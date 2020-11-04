@@ -2,7 +2,7 @@
 
 O Sketch é um aplicativo web simples e leve idealizado para ajudar o usuário obter uma organização melhor de maneira mais prática e rápida.
 
-## Sumário
+# Sumário
 
 1. Home
 2. Projeto
