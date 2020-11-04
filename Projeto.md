@@ -1,0 +1,69 @@
+# Sumário
+
+1. Cronograma de Marcos
+2. Critérios de Aceitação e Término
+3. Riscos Gerais do projeto
+4. Recursos Disponíveis
+5. Stakeholders
+
+# Cronograma de Marcos
+
+## 25/11/2020
+
+Primeira grande entrega - **Front-end**
+
+## 23/12/2020
+
+Segunda grande entrega - **Back-end**
+
+## 07/01/2021
+
+Testes finais e data limite para o **término do projeto**.
+
+# Critérios de Aceitação e Término
+
+O projeto será **aceito** após satisfazer os seguintes critérios:
+
+1. Gerenciamento de usuários
+2. Gerenciamento de notas
+3. Gerenciamento de formulários
+4. Gerenciamento de pastas
+5. Gerenciamento de arquivos
+
+O projetos será **terminado** após satisfazer os seguintes critérios:
+
+1. Entregue Front-end
+2. Entregue Back-end
+3. Realizado e aprovado nos testes necessários
+
+# Riscos Gerais do projeto
+
+Fatores que podem atrasar ou desfavorecer o projeto:
+
+1. Tempo curto para entregas
+2. Baixa produtividade dos times
+3. Falhas nas funcionalidades
+4. Saída de membros importantes
+5. Desconhecimento técnico
+6. Falta de experiência dos times
+
+# Recursos Disponíveis
+
+## Recursos Humanos:
+
+1. Time de Gerencia (3 membros)
+2. Time de Desenvolvedores (2 membros)
+3. Time de Testes (4 membros)
+
+## Recursos Físicos:
+
+1. Computador Pessoal
+2. Internet Pessoal
+3. Plataforma de hospedagem de arquivos e código-fonte com controle de versão usando Git (Github)
+4. Editor de código-fonte (Visual Studio Code)
+
+# Stakeholders
+
+## Tabela
+
+<p align="center"><img src="https://i.imgur.com/L2ezxF1.png" alt="Stakeholders"></p>
