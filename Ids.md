@@ -136,6 +136,12 @@ Caso vejam algum erro aqui na página ou no conteúdo, por favor me avisem que e
 
 ![](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/blob/main/Imagens/Guia_de_ids/10-Folder.png)
 
+| Id        | Tipo   | Tela | Descrição                   |
+|-----------|--------|------|-----------------------------|
+| botao_32  | Botão  | T10  | Botão para o retorno        |
+| tabela_05 | Tabela | T10  | Tabela de Arquivos da pasta |
+| botao_31  | Botão  | T10  | Botão de Upload             |
+
 ## T11 - Tela de Visualização do Arquivos <a name="file"></a>
 
 ![](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/blob/main/Imagens/Guia_de_ids/11-File_View.png)
