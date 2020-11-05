@@ -90,7 +90,7 @@ Caso vejam algum erro aqui na página ou no conteúdo, por favor me avisem que e
 |-----------|--------|------|--------------------------|
 | botao_16  | Botão  | T06  | Botão de retorno         |
 | botao_17  | Botão  | T06  | Botão para edita a Nota  |
-| tabela_03 | Tabela | T06  | Tabela de anexos da nota |
+| tabela_04 | Tabela | T06  | Tabela de anexos da nota |
 
 ## T07 - Tela de Templates de Formulários <a name="formsT"></a>
 
