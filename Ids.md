@@ -26,38 +26,36 @@ Caso vejam algum erro aqui na página ou no conteúdo, por favor me avisem que e
 | Id       | Tipo  | Tela | Descrição         |
 |----------|-------|------|-------------------|
 | botao_01 | Botão | T01  | Botão de Login    |
-| botao_01 | Botão | T01  | Botão de Cadastro |	
-
+| botao_02 | Botão | T01  | Botão de Cadastro |
 
 ## T02 - Tela de Cadastro <a name="cadastro"></a>
 
 ![](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/blob/main/Imagens/Guia_de_ids/02-Tela_Cadastro.png)
 
-| Id       | Tipo                | Tela | Descrição                                             |
-|----------|---------------------|------|-------------------------------------------------------|
-| botao_03 | Botão               | T02  | Botão de retorno                                      |
-| form_01  | Campo de Formulário | T02  | Campo de Nome                                         |
-| form_02  | Campo de Formulário | T02  | Campo de Email                                        |
-| form_03  | Campo de Formulário | T02  | Campo de Confirmação de Email                         |
-| form_04  | Campo de Formulário | T02  | Campo de Senha                                        |
-| form_05  | Campo de Formulário | T02  | Campo de Confirmação de Senha                         |
-| botao_06 | Botão               | T02  | Botão de Confirmação de Cadastro                      |
-| botao_07 | Botão               | T02  | Botão para fechar o modal de Confirmação de Cadastro  |
+| botao_03 | Botão               | T02 | Botão de retorno                                      |
+|----------|---------------------|-----|-------------------------------------------------------|
+| form_01  | Campo de Formulário | T02 | Campo de Nome                                         |
+| form_02  | Campo de Formulário | T02 | Campo de Email                                        |
+| form_03  | Campo de Formulário | T02 | Campo de Confirmação de Email                         |
+| form_04  | Campo de Formulário | T02 | Campo de Senha                                        |
+| form_05  | Campo de Formulário | T02 | Campo de Confirmação de Senha                         |
+| botao_04 | Botão               | T02 | Botão de Confirmação de Cadastro                      |
+| botao_05 | Botão               | T02 | Botão para fechar o modal de Confirmação de Cadastro  |
 
 ## T03 - Tela de Login <a name="login"></a>
 
 ![](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/blob/main/Imagens/Guia_de_ids/03-Tela_Login.png)
 
-| Id       | Tipo                | Tela | Descrição                                     |
-|----------|---------------------|------|-----------------------------------------------|
-| botao_06 | Botão               | T03  | Botão de retorno                              |
-| form_06  | Campo de Formulário | T03  | Campo de Email                                |
-| form_07  | Campo de Formulário | T03  | Campo de Senha                                |
-| botao_07 | Botão               | T03  | Botão de Confirmação para entrar na aplicação |
+| Id       | Tipo                | Tela | Descrição        |
+|----------|---------------------|------|------------------|
+| botao_06 | Botão               | T03  | Botão de retorno |
+| form_06  | Campo de Formulário | T03  | Campo de Email   |
+| form_07  | Campo de Formulário | T03  | Campo de Senha   |
 
 ## T04 - Tela Principal <a name="principal"></a>
 
 ![](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/blob/main/Imagens/Guia_de_ids/04-Tela_Principal.png)
+
 | Id        | Tipo   | Tela | Descrição                              |
 |-----------|--------|------|----------------------------------------|
 | botao_08  | Botão  | T04  | Botão de retorno                       |
@@ -96,14 +94,15 @@ Caso vejam algum erro aqui na página ou no conteúdo, por favor me avisem que e
 
 ![](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/blob/main/Imagens/Guia_de_ids/07-Forms_Templates.png)
 
-| Id       | Tipo  | Tela | Descrição                     |
-|----------|-------|------|-------------------------------|
-| botao_17 | Botão | T07  | Botão de retorno              |
-| botao_18 | Botão | T07  | Botão do modelo de Formulário |
-| botao_19 | Botão | T07  | Botão do modelo de Formulário |
-| botao_20 | Botão | T07  | Botão do modelo de Formulário |
-| botao_21 | Botão | T07  | Botão do modelo de Formulário |
-| botao_22 | Botão | T07  | Botão do modelo de Formulário |
+| Id       | Tipo   | Tela | Descrição                          |
+|----------|--------|------|------------------------------------|
+| botao_18 | Botão  | T07  | Botão de retorno                   |
+| botao_19 | Botão  | T07  | Botão do modelo de Formulário      |
+| botao_20 | Botão  | T07  | Botão do modelo de Formulário      |
+| botao_21 | Botão  | T07  | Botão do modelo de Formulário      |
+| botao_22 | Botão  | T07  | Botão do modelo de Formulário      |
+| botao_23 | Botão  | T07  | Botão do modelo de Formulário      |
+| table_05 | Tabela | T07  | Tabela de Templates de Formulários |
 
 ## T08 - Tela de Edição de Formulários <a name="formsW"></a>
 
@@ -139,8 +138,8 @@ Caso vejam algum erro aqui na página ou no conteúdo, por favor me avisem que e
 | Id        | Tipo   | Tela | Descrição                   |
 |-----------|--------|------|-----------------------------|
 | botao_32  | Botão  | T10  | Botão para o retorno        |
-| tabela_05 | Tabela | T10  | Tabela de Arquivos da pasta |
-| botao_31  | Botão  | T10  | Botão de Upload             |
+| tabela_06 | Tabela | T10  | Tabela de Arquivos da pasta |
+| botao_33  | Botão  | T10  | Botão de Upload             |
 
 ## T11 - Tela de Visualização do Arquivos <a name="file"></a>
 
