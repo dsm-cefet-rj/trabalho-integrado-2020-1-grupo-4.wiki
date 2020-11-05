@@ -66,4 +66,4 @@ Fatores que podem atrasar ou desfavorecer o projeto:
 
 ## Tabela
 
-<p align="center"><img src="https://i.imgur.com/L2ezxF1.png" alt="Stakeholders"></p>
+<p align="center"><img src="https://i.imgur.com/BWh9tHU.png" alt="Stakeholders"></p>
