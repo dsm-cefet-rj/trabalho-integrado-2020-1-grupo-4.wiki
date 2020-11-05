@@ -59,6 +59,16 @@ Caso vejam algum erro aqui na página ou no conteúdo, por favor me avisem que e
 
 ![](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/blob/main/Imagens/Guia_de_ids/04-Tela_Principal.png)
 
+| Id        | Tipo                | Tela | Descrição                  |
+|-----------|---------------------|------|----------------------------|
+| botao_12  | Botão               | T05  | Botão de retorno           |
+| form_08   | Campo de Formulário | T05  | Nome da Nota               |
+| form_09   | Campo de Formulário | T05  | Conteúdo da Nota           |
+| tabela_03 | Tabela              | T05  | Lista de arquivos Anexados |
+| botao_13  | Botão               | T05  | Botão de Upload de Anexo   |
+| botao_14  | Botão               | T05  | Botão para Cancelar a Nota |
+| botao_15  | Botão               | T05  | Botão para Salvar a Nota   |
+
 ## T05 - Tela de Edições de Notas <a name="notasW"></a>
 
 ![](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/blob/main/Imagens/Guia_de_ids/05-Nota_W.png)
