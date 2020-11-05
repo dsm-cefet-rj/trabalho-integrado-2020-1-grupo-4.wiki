@@ -127,6 +127,11 @@ Caso vejam algum erro aqui na página ou no conteúdo, por favor me avisem que e
 
 ![](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/blob/main/Imagens/Guia_de_ids/09-Forms_R.png)
 
+| Id       | Tipo  | Tela | Descrição                      |
+|----------|-------|------|--------------------------------|
+| botao_30 | Botão | T09  | Botão para retorno             |
+| botao_31 | Botão | T09  | Botão para editar o Formulário |
+
 ## T10 - Tela do Conteúdo de uma Pasta <a name="folder"></a>
 
 ![](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/blob/main/Imagens/Guia_de_ids/10-Folder.png)
