@@ -5,7 +5,7 @@ Caso vejam algum erro, por favor me avisem que eu edito.
 
 | id_tela | Nome          |
 |---------|---------------|
-| T01     | Inicial       |
+| T01     | [Inicial](#headin)       |
 | T02     | Cadastro      |
 | T03     | Login         |
 | T04     | Principal     |
@@ -17,5 +17,5 @@ Caso vejam algum erro, por favor me avisem que eu edito.
 | T10     | Folder        |
 | T11     | File View     |
 
-# Tela inicial
+# Tela inicial <a name="headin"></a>
 ![](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/blob/main/Imagens/Guia_de_ids/01%20-%20Tela%20Inicial.png)
