@@ -48,7 +48,7 @@ Dado que um usuário informar seus dados na tela de cadastro <br/>
 quando está querendo poder ter seu cadastro realizado <br/>
 então o sistema deve oferecer a funcionalidade de preencher os campos de dados de cadastro. <br/>
 
-**História do usuário - 07**
+### História do usuário - 07 
 **Caso 7: Informar dados de login** <br/>
 **História:** Como​ um usuário do sistema eu gostaria de​ informar meu email e senha para​ que eu possa realizar o meu login. <br/>
 **Especificação de Teste:** <br/>
