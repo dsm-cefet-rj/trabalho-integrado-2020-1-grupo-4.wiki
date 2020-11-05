@@ -8,7 +8,7 @@
 
 # Introdução
 
-Essa página tem como objetivo explicar a motivação do projeto, sua viabilidade técnica e econômica.
+Essa página tem como objetivo explicar a motivação do projeto e sua viabilidade técnica e econômica.
 
 # Problema
 
