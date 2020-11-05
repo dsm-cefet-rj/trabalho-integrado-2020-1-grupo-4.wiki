@@ -94,7 +94,7 @@ então o sistema deve oferecer a funcionalidade de editar a nota, de cancelar a 
 **Especificação de Teste:** <br/>
 Dado que um usuário queira deletar uma nota, e esteja na tela de edição de notas <br/>
 quando quer excluir uma anotação <br/>
-então o sistema deve oferecer a funcionalidade de deletar uma nota. <br/>
+então o sistema deve oferecer a funcionalidade de deletar uma nota, com confirmação prévia. <br/>
 
 ### História do usuário - 13
 **Caso 13: Ver listagem das notas** <br/>
@@ -134,7 +134,7 @@ então o sistema deve oferecer a ele a opção de edição, e ao ser executada, 
 **Especificação de Teste:** <br/>
 Dado que um usuário queira deletar um formulário <br/>
 quando optar em excluir um formulário já existente <br/>
-então o sistema deve oferecer a ele a opção de deletar o formulário, e ao ser executada, realizar a exclusão. <br/>
+então o sistema deve oferecer a ele a opção de deletar o formulário, e ao ser executada, realizar a exclusão, com confirmação prévia. <br/>
 
 ### História do usuário - 18
 **Caso 18 - Cancelar edição de um formulário** <br/>
@@ -182,7 +182,7 @@ então o sistema deve realizar a listagem de todos eles. <br/>
 **Especificação de Teste:** <br/>
 Dado que um usuário queira excluir um arquivo <br/>
 quando o mesmo estiver presente em uma pasta <br/>
-então o sistema deve oferecer a função de exclusão e, ao ser executada, deletar o arquivo. <br/>
+então o sistema deve oferecer a função de exclusão e, ao ser executada, deletar o arquivo, com confirmação prévia. <br/>
 
 ### História do usuário - 24
 **Caso 24: Voltar à tela inicial** <br/>
