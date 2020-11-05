@@ -48,6 +48,13 @@ Caso vejam algum erro aqui na página ou no conteúdo, por favor me avisem que e
 
 ![](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/blob/main/Imagens/Guia_de_ids/03-Tela_Login.png)
 
+| Id       | Tipo                | Tela | Descrição                                     |
+|----------|---------------------|------|-----------------------------------------------|
+| botao_06 | Botão               | T03  | Botão de retorno                              |
+| form_06  | Campo de Formulário | T03  | Campo de Email                                |
+| form_07  | Campo de Formulário | T03  | Campo de Senha                                |
+| botao_07 | Botão               | T03  | Botão de Confirmação para entrar na aplicação |
+
 ## T04 - Tela Principal <a name="principal"></a>
 
 ![](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/blob/main/Imagens/Guia_de_ids/04-Tela_Principal.png)
