@@ -1,11 +1,11 @@
-# Ids de botões, tabelas e formulários
+## Ids de botões, tabelas e formulários
 
 Caso vejam algum erro, por favor me avisem que eu edito.
 
 
 | id_tela | Nome          |
 |---------|---------------|
-| T01     | [Inicial](#headin)       |
+| T01     | [Inicial](#inicial)       |
 | T02     | Cadastro      |
 | T03     | Login         |
 | T04     | Principal     |
@@ -17,5 +17,15 @@ Caso vejam algum erro, por favor me avisem que eu edito.
 | T10     | Folder        |
 | T11     | File View     |
 
-# Tela inicial <a name="headin"></a>
-![](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/blob/main/Imagens/Guia_de_ids/01%20-%20Tela%20Inicial.png)
+# Tela inicial <a name="inicial"></a>
+# Tela de Cadastro < name="cadastro"></a>
+# Tela de Login 
+# Tela Principal
+# Tela de Edições de Notas
+# Tela de Leitura de Notas
+# Tela de Templates de Formulários
+# Tela de Edição de Formulários
+# Tela de Leitura de Formulários
+# Tela do Conteúdo de uma Pasta
+# Tela de Visualização do Arquivos
+
