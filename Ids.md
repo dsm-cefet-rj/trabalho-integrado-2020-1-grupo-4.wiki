@@ -90,6 +90,11 @@ Caso vejam algum erro aqui na página ou no conteúdo, por favor me avisem que e
 
 ![](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/blob/main/Imagens/Guia_de_ids/07-Forms_Templates.png)
 
+| botao_16  | Botão  | T06 | Botão de retorno         |
+|-----------|--------|-----|--------------------------|
+| botao_17  | Botão  | T06 | Botão para edita a Nota  |
+| tabela_03 | Tabela | T06 | Tabela de anexos da nota |
+
 ## T08 - Tela de Edição de Formulários <a name="formsW"></a>
 
 ![](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/blob/main/Imagens/Guia_de_ids/08-Forms_W.png)
