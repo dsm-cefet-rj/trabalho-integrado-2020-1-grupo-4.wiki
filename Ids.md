@@ -18,14 +18,47 @@ Caso vejam algum erro aqui na página ou no conteúdo, por favor me avisem que e
 | T11     | [File View](#file)     |
 
 ## T01 - Tela inicial <a name="inicial"></a>
+
+![](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/blob/main/Imagens/Guia_de_ids/01-Tela_Inicial.png)
+
 ## T02 - Tela de Cadastro <a name="cadastro"></a>
+
+![](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/blob/main/Imagens/Guia_de_ids/02-Tela_Cadastro.png)
+
 ## T03 - Tela de Login <a name="login"></a>
+
+![](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/blob/main/Imagens/Guia_de_ids/03-Tela_Login.png)
+
 ## T04 - Tela Principal <a name="principal"></a>
+
+![](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/blob/main/Imagens/Guia_de_ids/04-Tela_Principal.png)
+
 ## T05 - Tela de Edições de Notas <a name="notasW"></a>
+
+![](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/blob/main/Imagens/Guia_de_ids/05-Nota_W.png)
+
 ## T06 - Tela de Leitura de Notas <a name="notasR"></a>
+
+![](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/blob/main/Imagens/Guia_de_ids/06-Notas_R.png)
+
 ## T07 - Tela de Templates de Formulários <a name="formsT"></a>
+
+![](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/blob/main/Imagens/Guia_de_ids/07-Forms_Templates.png)
+
 ## T08 - Tela de Edição de Formulários <a name="formsW"></a>
+
+![](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/blob/main/Imagens/Guia_de_ids/08-Forms_W.png)
+
 ## T09 - Tela de Leitura de Formulários <a name="formsR"></a>
+
+![](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/blob/main/Imagens/Guia_de_ids/09-Forms_R.png)
+
 ## T10 - Tela do Conteúdo de uma Pasta <a name="folder"></a>
+
+![](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/blob/main/Imagens/Guia_de_ids/10-Folder.png)
+
 ## T11 - Tela de Visualização do Arquivos <a name="file"></a>
+
+![](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/blob/main/Imagens/Guia_de_ids/11-File_View.png)
+
 
