@@ -1,8 +1,6 @@
 # Ids de botões, tabelas e formulários
 
-WIP - ALGUMAS COISAS AINDA ESTÃO SENDO AJUSTADAS
-
-Caso vejam algum erro aqui na página ou no conteúdo, por favor me avisem que eu edito.
+Caso vejam algum erro aqui na página ou no conteúdo, por favor me avisem que eu (Zirondi) edito.
  
 
 | id_tela | Nome                     |
