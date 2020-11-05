@@ -96,6 +96,15 @@ Caso vejam algum erro aqui na página ou no conteúdo, por favor me avisem que e
 
 ![](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/blob/main/Imagens/Guia_de_ids/07-Forms_Templates.png)
 
+| Id       | Tipo  | Tela | Descrição                     |
+|----------|-------|------|-------------------------------|
+| botao_17 | Botão | T07  | Botão de retorno              |
+| botao_18 | Botão | T07  | Botão do modelo de Formulário |
+| botao_19 | Botão | T07  | Botão do modelo de Formulário |
+| botao_20 | Botão | T07  | Botão do modelo de Formulário |
+| botao_21 | Botão | T07  | Botão do modelo de Formulário |
+| botao_22 | Botão | T07  | Botão do modelo de Formulário |
+
 ## T08 - Tela de Edição de Formulários <a name="formsW"></a>
 
 ![](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/blob/main/Imagens/Guia_de_ids/08-Forms_W.png)
