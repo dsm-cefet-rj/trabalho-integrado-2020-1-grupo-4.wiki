@@ -18,7 +18,7 @@ Caso vejam algum erro, por favor me avisem que eu edito.
 | T11     | File View     |
 
 # Tela inicial <a name="inicial"></a>
-# Tela de Cadastro < name="cadastro"></a>
+# Tela de Cadastro <a name="cadastro"></a>
 # Tela de Login 
 # Tela Principal
 # Tela de Edições de Notas
