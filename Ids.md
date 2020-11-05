@@ -19,7 +19,7 @@ Caso vejam algum erro aqui na página ou no conteúdo, por favor me avisem que e
 
 ## T01 - Tela inicial <a name="inicial"></a>
 
-<img align="right" src="ttps://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/blob/main/Imagens/Guia_de_ids/01-Tela_Inicial.png">
+<img align="right" src="https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/blob/main/Imagens/Guia_de_ids/01-Tela_Inicial.png">
 
 | Id       | Tipo  | Tela | Descrição         |
 |----------|-------|------|-------------------|
