@@ -31,6 +31,17 @@ Caso vejam algum erro aqui na página ou no conteúdo, por favor me avisem que e
 
 ![](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/blob/main/Imagens/Guia_de_ids/02-Tela_Cadastro.png)
 
+| Id       | Tipo                | Tela | Descrição                                             |
+|----------|---------------------|------|-------------------------------------------------------|
+| botao_05 | Botão               | T02  | Botão de retorno                                      |
+| form_01  | Campo de Formulário | T02  | Campo de Nome                                         |
+| form_02  | Campo de Formulário | T02  | Campo de Email                                        |
+| form_03  | Campo de Formulário | T02  | Campo de Confirmação de Email                         |
+| form_04  | Campo de Formulário | T02  | Campo de Senha                                        |
+| form_05  | Campo de Formulário | T02  | Campo de Confirmação de Senha                         |
+| botao_06 | Botão               | T02  | Botão de Confirmação de Cadastro                      |
+| botao_07 | Botão               | T02  | Botão para fechar o modal de Confirmação de Cadastro  |
+
 ## T03 - Tela de Login <a name="login"></a>
 
 ![](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/blob/main/Imagens/Guia_de_ids/03-Tela_Login.png)
