@@ -186,7 +186,7 @@ então o sistema deve oferecer a função de exclusão e, ao ser executada, dele
 **História:** Como​ um usuário do sistema, eu gostaria de​ poder ter a opção de voltar a tela inicial para​ que eu possa manter meu controle na aplicação. <br/>
 **Especificação de Teste:** <br/>
 Dado que um usuário do sistema queira voltar a tela inicial <br/>
-quando está em outra tela <br/>
+quando está em qualquer tela <br/>
 então o sistema deve oferecer a ele um atalho rápido para retorno à tela principal. <br/>
 
 
