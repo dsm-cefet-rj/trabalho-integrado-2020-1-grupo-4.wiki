@@ -64,7 +64,7 @@ Caso vejam algum erro aqui na página ou no conteúdo, por favor me avisem que e
 | botao_09  | Botão  | T04  | Botão de Criação de uma nova Nota      |
 | botao_10  | Botão  | T04  | Botão de Criação de um novo Formulário |
 | botao_11  | Botão  | T04  | Botão de Criação de uma nova Pasta     |
-| tabela_01 | Tabela | T04  | Tabela dos botões 09:11                |
+| tabela_01 | Tabela | T04  | Tabela dos botões 09, 10, 11           |
 | tabela_02 | Tabela | T04  | Tabela com o conteúdo do Usuário (*)   |
 
 
