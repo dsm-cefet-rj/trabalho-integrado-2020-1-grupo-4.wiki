@@ -146,4 +146,9 @@ Caso vejam algum erro aqui na página ou no conteúdo, por favor me avisem que e
 
 ![](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/blob/main/Imagens/Guia_de_ids/11-File_View.png)
 
+| Id       | Tipo  | Tela | Descrição                    |
+|----------|-------|------|------------------------------|
+| botao_34 | Botão | T11  | Botão de retorno             |
+| botao_35 | Botão | T11  | Botão para Deletar o Arquivo |
+
 
