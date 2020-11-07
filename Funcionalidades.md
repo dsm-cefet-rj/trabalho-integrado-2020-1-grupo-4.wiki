@@ -1,1 +1,0 @@
-contém funcionalidades
