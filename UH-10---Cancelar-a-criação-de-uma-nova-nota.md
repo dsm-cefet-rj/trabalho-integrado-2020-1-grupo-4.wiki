@@ -1,5 +1,5 @@
-**História:** Como​ um usuário do sistema, eu gostaria de​ poder, na tela de criar uma nova nota, clicar em cancelar para​ caso eu queira desistir de escrever a nota. <br/>
+**História:** Como​ um usuário do sistema, eu gostaria de​ poder, na tela de criar uma nova nota, clicar em cancelar, caso eu queira desistir de escrever a nota. <br/>
 **Especificação de Teste:** <br/>
-Dado que um usuário queira utilizar o botão de cancelar na tela de criação de nova nota <br/>
-quando está querendo poder cancelar a ação caso queira desistir dela <br/>
-então o sistema deve oferecer a funcionalidade de cancelar, desistindo da nova nota criada. <br/>
+Dado que um usuário esteja com uma nota aberta, após ser clicado "new note" em "Your Archive" <br/>
+quando clicar em "Cancelar"<br/>
+então a aplicação retorna para a tela de "Your Archive" <br/>
