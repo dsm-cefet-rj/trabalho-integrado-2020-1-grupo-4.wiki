@@ -3,6 +3,6 @@
 **Especificação de Teste:** <br/>
 Dado que um usuário esteja na tela "Your Archive"  <br/>
 quando o usuário clicar em "new note" <br/>
-deve ser aberta uma tela que contém o nome da nota, o espaço de texto onde deve estar o conteúdo, e um botão "choose file" que permite anexar arquivos, um botão para cancelar, caso o usuário não queira mais criar aquela nota; e um botão para salvá-la.
+deve ser aberta uma tela que tenha o nome da nota; o espaço de texto onde deve estar o conteúdo; e um botão "Choose file", que permite anexar arquivos; um espaço para os anexos; um botão para cancelar, caso o usuário não queira mais criar aquela nota; e um botão para salvá-la.
 
 <br/>
