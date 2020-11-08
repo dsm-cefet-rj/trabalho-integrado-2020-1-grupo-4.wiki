@@ -1,5 +1,5 @@
 **História:** Como​ um usuário do sistema, eu gostaria de​ poder editar uma nota para​ que eu possa realizar alterações desejadas. <br/>
 **Especificação de Teste:** <br/>
-Dado que um usuário queira editar uma nota <br/>
-quando está querendo realizar as alterações necessárias <br/>
-então o sistema deve oferecer a funcionalidade de editar a nota, de cancelar a edição e de salvar as alterações. <br/>
+Dado que o usuário esteja na tela de visualizar a nota <br/>
+quando o usuário clicar em "Edit" <br/>
+então aquela nota deve ser aberta em sua tela de edição. Esta tela deve conter um espaço para se editar o nome da nota, outro espaço para se editar seu conteúdo, deve conter um espaço "Attachments" para os anexos, um botão "Choose file" para ser feito upload de arquivos; e um botão para deletar e outro botão para salvar. Deve haver também um botão para se retornar à tela anterior. <br/>
