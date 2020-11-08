@@ -1,4 +1,4 @@
-**Caso 5: Visualizar arquivo** <br/>
+**Caso 4: Visualizar Arquivo** <br/>
 **História:** Como​ um usuário do sistema, eu gostaria de​ visualizar meus arquivos para​ poder acessar em outros dispositivos ou liberar espaço no meu dispositivo. <br/>
 **Especificação de Teste:** <br/>
 Dado que o usuário tenha entrado numa pasta <br/>
