@@ -1,4 +1,4 @@
-**Caso 5: Gerenciar os arquivos** <br/>
+**Caso 5: Visualizar arquivo** <br/>
 **História:** Como​ um usuário do sistema, eu gostaria de​ gerenciar meus arquivos para​ poder acessar em outros dispositivos ou liberar espaço no meu dispositivo. <br/>
 **Especificação de Teste:** <br/>
 Dado que o usuário esteja na tela "Your Acrchive" <br/>
