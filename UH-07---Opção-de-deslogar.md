@@ -1,4 +1,4 @@
-**Caso 2: Opção de deslogar**
+**Caso 2: Opção de deslogar** <br/>
 **História:** Como​ um usuário do sistema eu gostaria de​ ter a opção de deslogar para​ que eu possa sair da aplicação. <br/>
 **Especificação de Teste:** <br/>
 Dado que o usuário esteja na tela "Your Archive" <br/>
