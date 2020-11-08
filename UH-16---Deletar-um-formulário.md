@@ -1,4 +1,4 @@
-**Caso 17: Deletar um formulário** <br/>
+**Caso 16: Deletar um formulário** <br/>
 **História:** Como​ um usuário do sistema, eu gostaria de ​poder deletar um formulário para​ que eu possa excluir um formulário já existente. <br/>
 **Especificação de Teste:** <br/>
 Dado que o usuário esteja na tela de edição de formulário <br/>
