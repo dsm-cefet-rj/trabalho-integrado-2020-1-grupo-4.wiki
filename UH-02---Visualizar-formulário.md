@@ -3,4 +3,4 @@
 **Especificação de Teste:** <br/>
 Dado que o usuário esteja na tela "Your Archive"  <br/>
 quando clicar em um formulário existente <br/>
-então deve ser aberta uma tela contendo o formulário. Essa tela deve ter um botão "Editar" que permita o usuário editar o formulário.  <br/>
+então deve ser aberta uma tela contendo o formulário. Essa tela deve ter um botão "Editar" que abra uma tela que permita o usuário editar o formulário.  <br/>
