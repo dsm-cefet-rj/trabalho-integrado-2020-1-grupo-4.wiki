@@ -1,0 +1,6 @@
+**Caso 2: Visualizar Pasta**
+**História:** Como​ um usuário do sistema, eu gostaria de​ visualizar minhas pastas para​ poder visualizar e gerenciar os arquivos presentes nelas, ou adicionar novos arquivos. <br/>
+**Especificação de Teste:** <br/>
+Dado que o usuário esteja na tela de "Your Archive" <br/>
+Quando clicar em uma pasta <br/>
+Então a pasta deve ser aberta. Essa tela deve conter o nome da pasta acompanhado de um ícone e da data de criação; pode conter uma lista de arquivos; e deve possuir um botão de upload de arquivo. <br/>
