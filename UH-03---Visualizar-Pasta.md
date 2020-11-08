@@ -1,4 +1,4 @@
-**Caso 2: Visualizar Pasta**
+**Caso 2: Visualizar Pasta** <br/>
 **História:** Como​ um usuário do sistema, eu gostaria de​ visualizar minhas pastas para​ poder visualizar e gerenciar os arquivos presentes nelas, ou adicionar novos arquivos. <br/>
 **Especificação de Teste:** <br/>
 Dado que o usuário esteja na tela de "Your Archive" <br/>
