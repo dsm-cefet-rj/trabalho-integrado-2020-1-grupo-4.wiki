@@ -1,6 +1,6 @@
-**Caso 3: Gerenciar os formulários** <br/>
-**História:** Como​ um usuário do sistema, eu gostaria de​ gerenciar meus formulários para​ planejar meus formulários melhor. <br/>
+**Caso 3: Visualizar formulário** <br/>
+**História:** Como​ um usuário do sistema, eu gostaria de​ visualizar meus formulários <br/>
 **Especificação de Teste:** <br/>
-Dado que um usuário queira gerenciar seus formulários <br/>
-quando está querendo melhorar os seus planejamentos <br/>
-então o sistema deve oferecer as funcionalidades de registrar, editar e deletar. <br/>
+Dado que o usuário esteja na tela "Your Archive"  <br/>
+quando clicar em um formulário existente <br/>
+então deve ser aberta uma tela contendo o formulário. Essa tela deve ter um botão "Editar" que permita o usuário editar o formulário.  <br/>
