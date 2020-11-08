@@ -1,4 +1,4 @@
-**Caso 6: Cadastro de usuário** <br/>
+**Caso 5: Cadastro de usuário** <br/>
 **História:** Como​ um usuário do sistema, eu gostaria de​ informar meus dados na tela de cadastro para​ que eu possa realizar o meu cadastro <br/>
 **Especificação de Teste:** <br/>
 Dado que um usuário esteja na tela inicial (a que é mostrada assim que o app é aberto) <br/>
