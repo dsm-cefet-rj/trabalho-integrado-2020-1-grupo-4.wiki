@@ -1,4 +1,4 @@
-**Caso 22: Ver listagem dos arquivos presentes em uma pasta** <br/>
+**Caso 21: Ver listagem dos arquivos presentes em uma pasta** <br/>
 **História:** Como​ um usuário do sistema, eu gostaria de​ poder ver a listagem de arquivos em uma pasta para​ que eu possa ver os arquivos presentes na pasta selecionada. <br/>
 **Especificação de Teste:** <br/>
 Dado que o usuário esteja na tela "Your Acrchive" <br/>
