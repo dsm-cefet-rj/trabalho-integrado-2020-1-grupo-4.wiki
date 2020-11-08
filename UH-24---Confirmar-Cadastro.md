@@ -1,4 +1,4 @@
-**Caso 25: Confirmar Cadastro** <br/>
+**Caso 24: Confirmar Cadastro** <br/>
 **História:** Como​ um usuário do sistema, eu gostaria de​ receber uma confirmação do meu cadastro após a realização dele.
 **Especificação de Teste:** <br/>
 Dado que um usuário esteja na tela de Cadastrar usuário, e tenha preenchido todos os dados <br/>
