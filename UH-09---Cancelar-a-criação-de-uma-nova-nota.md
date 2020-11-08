@@ -1,4 +1,4 @@
-**Caso 9: Cancelar a Criação de uma nova nota**
+**Caso 9: Cancelar a Criação de uma nova nota** <br/>
 **História:** Como​ um usuário do sistema, eu gostaria de​ poder, na tela de criar uma nova nota, clicar em cancelar, caso eu queira desistir de escrever a nota. <br/>
 **Especificação de Teste:** <br/>
 Dado que um usuário esteja com uma nota aberta, após ser clicado "new note" em "Your Archive" <br/>
