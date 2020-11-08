@@ -1,4 +1,4 @@
-**Caso 3: Visualizar formulário** <br/>
+**Caso 2: Visualizar formulário** <br/>
 **História:** Como​ um usuário do sistema, eu gostaria de​ visualizar meus formulários <br/>
 **Especificação de Teste:** <br/>
 Dado que o usuário esteja na tela "Your Archive"  <br/>
