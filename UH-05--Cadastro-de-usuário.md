@@ -7,7 +7,7 @@ então deve ser aberta uma tela para cadastro de usuário, que deve conter os ca
 
 ### Protótipo <br/>
 **Clicar em "Sign Up"**<br>
-![](https://raw.githubusercontent.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/main/Imagens_Teste/Tela_inicial.PNG)
+![](https://raw.githubusercontent.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/main/docs/Telas_Teste/Tela_inicial.PNG)
 <br><br>
 **Tela de Cadastro** <br>
-![](https://raw.githubusercontent.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/main/Imagens_Teste/Tela_de_cadastro.PNG)
+![](https://raw.githubusercontent.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/main/docs/Telas_Teste/Tela_de_cadastro.PNG)
