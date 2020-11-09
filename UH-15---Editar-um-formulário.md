@@ -7,6 +7,6 @@ então deve ser aberta uma tela que permite a edição dos campos criados,  e a 
 
 ### Protótipo
 **Clicar em "Editar"** <br>
-![](https://raw.githubusercontent.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/main/Imagens_Teste/Visualizar_form.PNG) <br><br>
+![](https://raw.githubusercontent.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/main/docs/Telas_Teste/Visualizar_form.PNG) <br><br>
 **Editar Formulário** <br>
-![](https://raw.githubusercontent.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/main/Imagens_Teste/Tela_edicao_formulario.PNG)
+![](https://raw.githubusercontent.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/main/docs/Telas_Teste/Tela_edicao_formulario.PNG)
