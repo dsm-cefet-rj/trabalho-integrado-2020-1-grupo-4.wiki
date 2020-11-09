@@ -6,4 +6,7 @@ quando clicar em "Cancelar"<br/>
 então a aplicação retorna para a tela de "Your Archive" <br/>
 
 ### Protótipo
-![](https://raw.githubusercontent.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/main/Imagens/Guia_de_ids/05-Nota_W.png)
+**Clica em "Cancelar"** <br>
+![](https://raw.githubusercontent.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/main/Imagens_Teste/Tela_cria%C3%A7%C3%A3o_de_nota.PNG) <br><br>
+**Retorna à "Your Archive"** <br>
+![](https://raw.githubusercontent.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/main/Imagens_Teste/Tela_inicial_do_Perfil.PNG)
