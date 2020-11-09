@@ -4,3 +4,6 @@
 Dado que um usuário esteja com uma nota aberta, após ser clicado "new note" em "Your Archive" <br/>
 quando clicar em "Cancelar"<br/>
 então a aplicação retorna para a tela de "Your Archive" <br/>
+
+### Protótipo
+![](https://raw.githubusercontent.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/main/Imagens/Guia_de_ids/05-Nota_W.png)
