@@ -1,6 +1,6 @@
 | **PERFIL**                   | **USUÁRIO** | 
-|------------------------------|:-------:|
-|**FUNCIONALIDADE**                                      |
+|------------------------------|:-------:||
+**FUNCIONALIDADE**                       |
 | Criar nova conta             | x       |
 | Entrar na conta              | x       |
 | Fazer logout da conta        | x       |
