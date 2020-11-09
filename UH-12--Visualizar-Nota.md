@@ -3,3 +3,4 @@
 Dado que o usuário esteja na tela de "Your Archive"<br/>
 quando ele clicar em uma nota <br/>
 então a nota deve ser aberta para visualização. Tal tela deve conter um botão de "Editar" <br/>
+### Prototipo
