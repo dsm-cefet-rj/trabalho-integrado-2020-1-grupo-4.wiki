@@ -3,3 +3,9 @@
 Dado que um usuário esteja na tela de criação do formulário <br/>
 quando o mesmo clicar em cancelar <br/>
 então a aplicação retornará à tela de "Your Archive" <br/>
+
+###Protótipo
+**Cancelar Criação de Formulário** <br>
+![](https://raw.githubusercontent.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/main/Imagens_Teste/Criar_Formulario.PNG) <br><br>
+**Retorna à tela de "Your Archive" <br>
+![](https://raw.githubusercontent.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/main/Imagens_Teste/Tela_inicial_btnNovoForm.PNG)
