@@ -1,4 +1,4 @@
-| PERFIL                       | ^c USUÁRIO | ADMINISTRADOR |
+| PERFIL                       | ^ cUSUÁRIO | ADMINISTRADOR |
 |------------------------------|---------|---------------|
 |                       FUNCIONALIDADE                   |
 | Criar nova conta             | x       |               |
