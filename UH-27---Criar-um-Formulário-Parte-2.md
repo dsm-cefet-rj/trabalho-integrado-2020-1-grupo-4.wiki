@@ -7,6 +7,6 @@ então deve aparecer um formulário com no mínimo um campo, no qual devo escolh
 
 ### Protótipo
 **Escolher tipo de Formulário**
-![](https://raw.githubusercontent.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/main/Imagens_Teste/Tela_escolhe_tipo_formulario.PNG) <br><br>
+![](https://raw.githubusercontent.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/main/docs/Telas_Teste/Tela_escolhe_tipo_formulario.PNG) <br><br>
 **Criar Formulário** <br>
-![](https://raw.githubusercontent.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/main/Imagens_Teste/Criar_Formulario.PNG)
+![](https://raw.githubusercontent.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/main/docs/Telas_Teste/Criar_Formulario.PNG)
