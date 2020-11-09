@@ -8,8 +8,8 @@ Então deve ser aberta uma tela com uma lista de tipos de formulário, onde o us
 ### Protótipo
 **Clicar em "New Form"** <br>
 ![](https://raw.githubusercontent.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/main/Imagens_Teste/Tela_inicial_btnNovoForm.PNG) <br><br>
-**Criar Formulário** <br>
-![](https://raw.githubusercontent.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/main/Imagens_Teste/Criar_Formulario.PNG)
+**Escolher Tipo de Formulário** <br>
+![](https://raw.githubusercontent.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/main/Imagens_Teste/Tela_escolhe_tipo_formulario.PNG)
 
 
 
