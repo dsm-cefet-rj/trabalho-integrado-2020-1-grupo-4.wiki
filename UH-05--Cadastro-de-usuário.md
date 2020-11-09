@@ -6,6 +6,8 @@ quando clicar em "Sign Up" <br/>
 então deve ser aberta uma tela para cadastro de usuário, que deve conter os campos de Nome, Email, Confirmar Email, Senha, Confirmar senha e um botão "Cadastrar" para efetivar o cadastro. <br/>
 
 ### Protótipo <br/>
-_Tela da Esquerda (!!)_
-
-![](https://raw.githubusercontent.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/main/Imagens/Guia_de_ids/02-Tela_Cadastro.png)
+**Clicar em "Sign Up"**<br>
+![](https://raw.githubusercontent.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/main/Imagens_Teste/Tela_inicial.PNG)
+<br><br>
+**Tela de Cadastro** <br>
+![](https://raw.githubusercontent.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/main/Imagens_Teste/Tela_de_cadastro.PNG)
