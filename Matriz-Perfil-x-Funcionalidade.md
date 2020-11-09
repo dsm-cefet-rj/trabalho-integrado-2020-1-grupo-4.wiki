@@ -1,5 +1,5 @@
-| PERFIL                       | ^c USUÁRIO | ADMINISTRADOR |
-|------------------------------|---------|---------------|
+| PERFIL                       | USUÁRIO | ADMINISTRADOR |
+|------------------------------|:---------:|---------------|
 |                       FUNCIONALIDADE                   |
 | Criar nova conta             | x       |               |
 | Entrar na conta              | x       |               |
