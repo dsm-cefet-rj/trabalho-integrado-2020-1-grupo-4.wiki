@@ -4,3 +4,6 @@
 Dado que o usuário esteja na tela de "Your Archive" <br/>
 Quando clicar em uma pasta <br/>
 Então a pasta deve ser aberta. Essa tela deve conter o nome da pasta acompanhado de um ícone e da data de criação; pode conter uma lista de arquivos; e deve possuir um botão de upload de arquivo. <br/>
+
+### Protótipo
+![](https://raw.githubusercontent.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/main/Imagens/Guia_de_ids/10-Folder.png)
