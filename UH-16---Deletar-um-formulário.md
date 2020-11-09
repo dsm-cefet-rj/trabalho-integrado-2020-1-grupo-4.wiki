@@ -7,7 +7,7 @@ então a aplicação retornará a tela "Your Archive" e o formulário será excl
 
 ### Protótipo
 **Clicar em Deletar** <br>
-![](https://raw.githubusercontent.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/main/Imagens_Teste/Tela_edicao_formulario.PNG) <br><br>
+![](https://raw.githubusercontent.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/main/docs/Telas_Teste/Tela_edicao_formulario.PNG) <br><br>
 **Retornar à "Your Archive** <br>
-![](https://raw.githubusercontent.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/main/Imagens_Teste/Visualizar_pastas_criadas.PNG)
+![](https://raw.githubusercontent.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/main/docs/Telas_Teste/Visualizar_pastas_criadas.PNG)
 
