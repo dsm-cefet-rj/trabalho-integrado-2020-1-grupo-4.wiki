@@ -6,4 +6,7 @@ quando clicar num botão de "setinha para esquerda" no canto esquerdo superior d
 então a aplicação retornará para a tela de login <br/>
 
 ### Protótipo
-![](https://raw.githubusercontent.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/main/Imagens/Guia_de_ids/04-Tela_Principal.png)
+**Clicar na Setinha** <br>
+![](https://raw.githubusercontent.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/main/Imagens_Teste/Sair_da_aplicacao.PNG) <br><br>
+**Logout - Retorna à tela inicial** <br>
+![](https://raw.githubusercontent.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/main/Imagens_Teste/Tela_inicial.PNG)
