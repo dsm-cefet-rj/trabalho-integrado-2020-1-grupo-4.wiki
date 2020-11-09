@@ -4,3 +4,7 @@
 Dado que um usuário esteja na tela de Cadastrar usuário, e tenha preenchido todos os dados <br/>
 quando clicar em "Cadastrar" <br/>
 então o app deve mostrar um alert mostrando que o cadastro foi confirmado. <br/>
+
+### Protótipo
+_Tela da Direita (!!)_
+![](https://raw.githubusercontent.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/main/Imagens/Guia_de_ids/02-Tela_Cadastro.png)
