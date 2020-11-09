@@ -1,1 +1,1 @@
-<p align="center"><a href="https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/wiki">Voltar para Home</a></p>
+<p align="center"><h1><a href="https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/wiki">Documentação</a></H1></p>
