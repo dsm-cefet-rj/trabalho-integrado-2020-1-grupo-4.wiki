@@ -7,7 +7,7 @@ deve ser aberta uma tela que tenha o nome da nota; o espaço de texto onde deve 
 
 ### Protótipo <br>
 **Clicar em  "New Note"** <br>
-![](https://raw.githubusercontent.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/main/Imagens_Teste/Tela_inicial_do_Perfil.PNG) <br><br>
+![](https://raw.githubusercontent.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/main/docs/Telas_Teste/Tela_inicial_do_Perfil.PNG) <br><br>
 **Criar a nota** <br>
-![](https://raw.githubusercontent.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/main/Imagens_Teste/Tela_cria%C3%A7%C3%A3o_de_nota.PNG)
+![](https://raw.githubusercontent.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/main/docs/Telas_TesteTela_cria%C3%A7%C3%A3o_de_nota.PNG)
 
