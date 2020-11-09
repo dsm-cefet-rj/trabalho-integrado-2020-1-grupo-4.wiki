@@ -6,4 +6,7 @@ quando clicar em um formulário existente <br/>
 então deve ser aberta uma tela contendo o formulário. Essa tela deve ter um botão "Editar" que abra uma tela que permita o usuário editar o formulário.  <br/>
 
 #### Protótipo <br/> 
-![](https://raw.githubusercontent.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/main/Imagens/Guia_de_ids/09-Forms_R.png)
+**Ao clicar num formulário existente** <br>
+![](https://raw.githubusercontent.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/main/Imagens_Teste/Ver_Forms_criados.PNG) <br><br>
+**Visualizar Formulário** <br>
+![](https://raw.githubusercontent.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/main/Imagens_Teste/Visualizar_form.PNG)
