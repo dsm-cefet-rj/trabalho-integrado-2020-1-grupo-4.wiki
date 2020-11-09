@@ -7,9 +7,9 @@ Então a pasta deve ser aberta. Essa tela deve conter o nome da pasta acompanhad
 
 ### Protótipo
 **Clicar numa pasta** <br>
-![](https://raw.githubusercontent.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/main/Imagens_Teste/Visualizar_pastas_criadas.PNG) <br><br>
+![](https://raw.githubusercontent.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/main/docs/Telas_Teste/Visualizar_pastas_criadas.PNG) <br><br>
 **Visualizar uma pasta** <br>
-![](https://raw.githubusercontent.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/main/Imagens_Teste/Arquivos_na_pasta.PNG)
+![](https://raw.githubusercontent.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/main/docs/Telas_Teste/Arquivos_na_pasta.PNG)
 
 
 
