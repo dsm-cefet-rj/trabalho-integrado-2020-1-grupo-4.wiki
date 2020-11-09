@@ -7,6 +7,6 @@ então aquela nota deve ser aberta em sua tela de edição. Esta tela deve conte
 
 ### Protótipo
 **Clicar numa nota existente** <br>
-![](https://raw.githubusercontent.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/main/Imagens_Teste/Ver_lista_notas_criadas.PNG) <br><br>
+![](https://raw.githubusercontent.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/main/docs/Telas_Teste/Ver_lista_notas_criadas.PNG) <br><br>
 **visualizar nota** <br>
-![](https://raw.githubusercontent.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/main/Imagens_Teste/Visualizar_nota.PNG)
+![](https://raw.githubusercontent.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/main/docs/Telas_Teste/Visualizar_nota.PNG)
