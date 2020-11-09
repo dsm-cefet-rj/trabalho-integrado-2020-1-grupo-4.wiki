@@ -29,9 +29,6 @@ Esse projeto é de desenvolvimento acadêmico então as equipes envolvidas não 
 
 | motivo                    | valor em R$ |
 |---------------------------|-------------|
-| Equipe de Desenvolvimento | 0,00        |
-| Equipe de Testes          | 0,00        |
-| Equipe de Gerenciamento   | 0,00        |
 | Deploy                    | 0,00*       |
 
 *Existem diversos planos gratuitos para aplicações em pequena escala (front-end e back-end), porém quando a aplicação adquirir um fluxo massivo de usuários será necessário um plano pago.
