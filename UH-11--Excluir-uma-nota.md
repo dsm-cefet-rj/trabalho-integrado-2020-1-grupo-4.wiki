@@ -6,7 +6,7 @@ então a aplicação retornará para "Your Archive" e a nota será excluída. <b
 
 ### Prototipo <br>
 **Clicar em Deletar** <br>
-![](https://raw.githubusercontent.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/main/Imagens_Teste/Editar_Nota.PNG) <br><br>
+![](https://raw.githubusercontent.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/main/docs/Telas_Teste/Editar_Nota.PNG) <br><br>
 **Retornar à "Your Archive"** <br>
-![](https://raw.githubusercontent.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/main/Imagens_Teste/Tela_inicial_btnNovoForm.PNG)
+![](https://raw.githubusercontent.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/main/docs/Telas_Teste/Tela_inicial_btnNovoForm.PNG)
 
