@@ -4,3 +4,9 @@
 Dado que o usuário esteja na tela de editar formulário <br/>
 quando clicar no botão de "setinha" no canto superior esquerdo da tela <br/>
 então a aplicação retornará à tela "Your Archive" e a edição é cancelada.<br/>
+
+### Protótipo
+**Clicar na setinha no canto superior esquerdo** <br>
+![](https://raw.githubusercontent.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/main/Imagens_Teste/Tela_edicao_formulario.PNG) <br><br>
+**Retornar à tela "Your Archive"** <br>
+![](https://raw.githubusercontent.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/main/Imagens_Teste/Tela_inicial_btnNovoForm.PNG)
