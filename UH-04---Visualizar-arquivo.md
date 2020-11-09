@@ -7,7 +7,7 @@ então deve ser aberta uma tela que conterá o nome do arquivo acompanhado de um
 
 ### Protótipo
 **Clicar num arquivo** <br>
-![](https://raw.githubusercontent.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/main/Imagens_Teste/Arquivos_na_pasta.PNG) <br><br>
+![](https://raw.githubusercontent.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/main/docs/Telas_Teste/Arquivos_na_pasta.PNG) <br><br>
 **Visualizar um arquivo** <br>
-![](https://raw.githubusercontent.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/main/Imagens_Teste/Visualizar_Deletar_Arq.PNG)
+![](https://raw.githubusercontent.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/main/docs/Telas_Teste/Visualizar_Deletar_Arq.PNG)
 
