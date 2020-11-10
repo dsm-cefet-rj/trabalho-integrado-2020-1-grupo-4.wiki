@@ -113,7 +113,7 @@ Essa página tem como objetivo documentar e definir os requisitos do projeto.
 
 ### Tela
 
-<center>
+<p align="center">
 
 **Antes de efetuar o Login**
 
@@ -125,7 +125,7 @@ Essa página tem como objetivo documentar e definir os requisitos do projeto.
 
 <img src="https://raw.githubusercontent.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/main/docs/Telas_Teste/Tela_inicial_do_Perfil.PNG" alt="tela">
 
-</center>
+</p>
 
 ## UH02 - Visualizar formulário
 
@@ -145,7 +145,7 @@ Essa página tem como objetivo documentar e definir os requisitos do projeto.
 
 ### Tela
 
-<center>
+<p align="center">
 
 **Ao clicar num formulário existente**
 
@@ -157,7 +157,7 @@ Essa página tem como objetivo documentar e definir os requisitos do projeto.
 
 <img src="https://raw.githubusercontent.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/main/docs/Telas_Teste/Visualizar_form.PNG" alt="tela">
 
-</center>
+</p>
 
 ## UH03 - Visualizar pasta
 
@@ -177,7 +177,7 @@ Essa página tem como objetivo documentar e definir os requisitos do projeto.
 
 ### Tela
 
-<center>
+<p align="center">
 
 **Clicar numa pasta**
 
@@ -189,7 +189,7 @@ Essa página tem como objetivo documentar e definir os requisitos do projeto.
 
 <img src="https://raw.githubusercontent.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/main/docs/Telas_Teste/Arquivos_na_pasta.PNG" alt="tela">
 
-</center>
+</p>
 
 ## UH04 - Visualizar arquivo
 
@@ -209,7 +209,7 @@ Essa página tem como objetivo documentar e definir os requisitos do projeto.
 
 ### Tela
 
-<center>
+<p align="center">
 
 **Clicar num arquivo**
 
@@ -221,7 +221,7 @@ Essa página tem como objetivo documentar e definir os requisitos do projeto.
 
 <img src="https://raw.githubusercontent.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/main/docs/Telas_Teste/Visualizar_Deletar_Arq.PNG" alt="tela">
 
-</center>
+</p>
 
 ## UH05 - Cadastro de usuário
 
@@ -241,7 +241,7 @@ Essa página tem como objetivo documentar e definir os requisitos do projeto.
 
 ### Tela
 
-<center>
+<p align="center">
 
 **Clicar em "Sign Up"**
 
@@ -253,7 +253,7 @@ Essa página tem como objetivo documentar e definir os requisitos do projeto.
 
 <img src="https://raw.githubusercontent.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/main/docs/Telas_Teste/Tela_de_cadastro.PNG" alt="tela">
 
-</center>
+</p>
 
 ## UH06 - Opção de deslogar
 
@@ -273,7 +273,7 @@ Essa página tem como objetivo documentar e definir os requisitos do projeto.
 
 ### Tela
 
-<center>
+<p align="center">
 
 **Clicar na Setinha**
 
@@ -285,7 +285,7 @@ Essa página tem como objetivo documentar e definir os requisitos do projeto.
 
 <img src="https://raw.githubusercontent.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/main/docs/Telas_Teste/Tela_inicial.PNG" alt="tela">
 
-</center>
+</p>
 
 ## UH07 - Criar nova nota
 
@@ -305,7 +305,7 @@ Essa página tem como objetivo documentar e definir os requisitos do projeto.
 
 ### Tela
 
-<center>
+<p align="center">
 
 **parte1**
 
@@ -317,7 +317,7 @@ Essa página tem como objetivo documentar e definir os requisitos do projeto.
 
 <img src="" alt="tela">
 
-</center>
+</p>
 
 ## UH08 - Cancelar a criação de uma nova nota
 
@@ -337,7 +337,7 @@ Essa página tem como objetivo documentar e definir os requisitos do projeto.
 
 ### Tela
 
-<center>
+<p align="center">
 
 **parte1**
 
@@ -349,7 +349,7 @@ Essa página tem como objetivo documentar e definir os requisitos do projeto.
 
 <img src="" alt="tela">
 
-</center>
+</p>
 
 ## UH09 - Editar uma nota existente
 
@@ -369,7 +369,7 @@ Essa página tem como objetivo documentar e definir os requisitos do projeto.
 
 ### Tela
 
-<center>
+<p align="center">
 
 **parte1**
 
@@ -381,7 +381,7 @@ Essa página tem como objetivo documentar e definir os requisitos do projeto.
 
 <img src="" alt="tela">
 
-</center>
+</p>
 
 ## UH10 - Excluir uma nota
 
@@ -401,7 +401,7 @@ Essa página tem como objetivo documentar e definir os requisitos do projeto.
 
 ### Tela
 
-<center>
+<p align="center">
 
 **parte1**
 
@@ -413,7 +413,7 @@ Essa página tem como objetivo documentar e definir os requisitos do projeto.
 
 <img src="" alt="tela">
 
-</center>
+</p>
 
 ## UH11 - Visualizar nota
 
@@ -433,7 +433,7 @@ Essa página tem como objetivo documentar e definir os requisitos do projeto.
 
 ### Tela
 
-<center>
+<p align="center">
 
 **parte1**
 
@@ -445,7 +445,7 @@ Essa página tem como objetivo documentar e definir os requisitos do projeto.
 
 <img src="" alt="tela">
 
-</center>
+</p>
 
 ## UH12 - Criar um formulário (parte 1)
 
@@ -465,7 +465,7 @@ Essa página tem como objetivo documentar e definir os requisitos do projeto.
 
 ### Tela
 
-<center>
+<p align="center">
 
 **parte1**
 
@@ -477,7 +477,7 @@ Essa página tem como objetivo documentar e definir os requisitos do projeto.
 
 <img src="" alt="tela">
 
-</center>
+</p>
 
 ## UH13 - Cancelar a criação de um formulário
 
@@ -497,7 +497,7 @@ Essa página tem como objetivo documentar e definir os requisitos do projeto.
 
 ### Tela
 
-<center>
+<p align="center">
 
 **parte1**
 
@@ -509,7 +509,7 @@ Essa página tem como objetivo documentar e definir os requisitos do projeto.
 
 <img src="" alt="tela">
 
-</center>
+</p>
 
 ## UH14 - Editar um formulário
 
@@ -529,7 +529,7 @@ Essa página tem como objetivo documentar e definir os requisitos do projeto.
 
 ### Tela
 
-<center>
+<p align="center">
 
 **parte1**
 
@@ -541,7 +541,7 @@ Essa página tem como objetivo documentar e definir os requisitos do projeto.
 
 <img src="" alt="tela">
 
-</center>
+</p>
 
 ## UH15 - Deletar um formulário
 
@@ -561,7 +561,7 @@ Essa página tem como objetivo documentar e definir os requisitos do projeto.
 
 ### Tela
 
-<center>
+<p align="center">
 
 **parte1**
 
@@ -573,7 +573,7 @@ Essa página tem como objetivo documentar e definir os requisitos do projeto.
 
 <img src="" alt="tela">
 
-</center>
+</p>
 
 ## UH16 - Cancelar a edição de um formulário
 
@@ -593,7 +593,7 @@ Essa página tem como objetivo documentar e definir os requisitos do projeto.
 
 ### Tela
 
-<center>
+<p align="center">
 
 **parte1**
 
@@ -605,7 +605,7 @@ Essa página tem como objetivo documentar e definir os requisitos do projeto.
 
 <img src="" alt="tela">
 
-</center>
+</p>
 
 ## UH17 - Visualizar formulário
 
@@ -625,7 +625,7 @@ Essa página tem como objetivo documentar e definir os requisitos do projeto.
 
 ### Tela
 
-<center>
+<p align="center">
 
 **parte1**
 
@@ -637,7 +637,7 @@ Essa página tem como objetivo documentar e definir os requisitos do projeto.
 
 <img src="" alt="tela">
 
-</center>
+</p>
 
 ## UH18 - Criar pastas no sistema
 
@@ -657,7 +657,7 @@ Essa página tem como objetivo documentar e definir os requisitos do projeto.
 
 ### Tela
 
-<center>
+<p align="center">
 
 **parte1**
 
@@ -669,7 +669,7 @@ Essa página tem como objetivo documentar e definir os requisitos do projeto.
 
 <img src="" alt="tela">
 
-</center>
+</p>
 
 ## UH19 - Realizar upload de arquivos nas notas
 
@@ -689,7 +689,7 @@ Essa página tem como objetivo documentar e definir os requisitos do projeto.
 
 ### Tela
 
-<center>
+<p align="center">
 
 **parte1**
 
@@ -701,7 +701,7 @@ Essa página tem como objetivo documentar e definir os requisitos do projeto.
 
 <img src="" alt="tela">
 
-</center>
+</p>
 
 ## UH20 - Visualizar arquivos em uma pasta
 
@@ -721,7 +721,7 @@ Essa página tem como objetivo documentar e definir os requisitos do projeto.
 
 ### Tela
 
-<center>
+<p align="center">
 
 **parte1**
 
@@ -733,7 +733,7 @@ Essa página tem como objetivo documentar e definir os requisitos do projeto.
 
 <img src="" alt="tela">
 
-</center>
+</p>
 
 ## UH21 - Deletar arquivo em uma pasta
 
@@ -753,7 +753,7 @@ Essa página tem como objetivo documentar e definir os requisitos do projeto.
 
 ### Tela
 
-<center>
+<p align="center">
 
 **parte1**
 
@@ -765,7 +765,7 @@ Essa página tem como objetivo documentar e definir os requisitos do projeto.
 
 <img src="" alt="tela">
 
-</center>
+</p>
 
 ## UH22 - Voltar à tela inicial
 
@@ -785,7 +785,7 @@ Essa página tem como objetivo documentar e definir os requisitos do projeto.
 
 ### Tela
 
-<center>
+<p align="center">
 
 **parte1**
 
@@ -797,7 +797,7 @@ Essa página tem como objetivo documentar e definir os requisitos do projeto.
 
 <img src="" alt="tela">
 
-</center>
+</p>
 
 ## UH23 - Confirmar cadastro
 
@@ -817,7 +817,7 @@ Essa página tem como objetivo documentar e definir os requisitos do projeto.
 
 ### Tela
 
-<center>
+<p align="center">
 
 **parte1**
 
@@ -829,7 +829,7 @@ Essa página tem como objetivo documentar e definir os requisitos do projeto.
 
 <img src="" alt="tela">
 
-</center>
+</p>
 
 ## UH24 - Cancelar edição de nota
 
@@ -849,7 +849,7 @@ Essa página tem como objetivo documentar e definir os requisitos do projeto.
 
 ### Tela
 
-<center>
+<p align="center">
 
 **parte1**
 
@@ -861,7 +861,7 @@ Essa página tem como objetivo documentar e definir os requisitos do projeto.
 
 <img src="" alt="tela">
 
-</center>
+</p>
 
 ## UH25 - Upload de arquivos em uma pasta
 
@@ -881,7 +881,7 @@ Essa página tem como objetivo documentar e definir os requisitos do projeto.
 
 ### Tela
 
-<center>
+<p align="center">
 
 **parte1**
 
@@ -893,7 +893,7 @@ Essa página tem como objetivo documentar e definir os requisitos do projeto.
 
 <img src="" alt="tela">
 
-</center>
+</p>
 
 ## UH26 - Criar formulário (Parte 2)
 
@@ -913,7 +913,7 @@ Essa página tem como objetivo documentar e definir os requisitos do projeto.
 
 ### Tela
 
-<center>
+<p align="center">
 
 **parte1**
 
@@ -925,7 +925,7 @@ Essa página tem como objetivo documentar e definir os requisitos do projeto.
 
 <img src="" alt="tela">
 
-</center>
+</p>
 
 ## UH27 - <Titulo>
 
@@ -945,7 +945,7 @@ Essa página tem como objetivo documentar e definir os requisitos do projeto.
 
 ### Tela
 
-<center>
+<p align="center">
 
 **parte1**
 
@@ -957,11 +957,11 @@ Essa página tem como objetivo documentar e definir os requisitos do projeto.
 
 <img src="" alt="tela">
 
-</center>
+</p>
 
 # Matriz CRUD
 
-<center>
+<p align="center">
 
 | FUNCIONALIDADE / ENTIDADE    | USUÁRIO | NOTA  | FORMULÁRIO | PASTAS | ARQUIVOS |
 | ---------------------------- | :-----: | :---: | :--------: | :----: | :------: |
@@ -986,11 +986,11 @@ Essa página tem como objetivo documentar e definir os requisitos do projeto.
 | Adicionar arquivos na pasta  |         |       |            |        |          |
 | Deletar arquivos da pasta    |         |       |            |        |          |
 
-</center>
+</p>
 
 # Matriz Perfil
 
-<center>
+<p align="center">
 
 | **FUNCIONALIDADE / PERFIL**  | **USUÁRIO** |
 | ---------------------------- | :---------: |
@@ -1015,7 +1015,7 @@ Essa página tem como objetivo documentar e definir os requisitos do projeto.
 | Adicionar arquivos na pasta  |      x      |
 | Deletar arquivos da pasta    |      x      |
 
-</center>
+</p>
 
 # Requisitos
 
