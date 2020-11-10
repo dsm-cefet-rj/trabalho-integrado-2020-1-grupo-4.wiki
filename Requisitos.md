@@ -113,19 +113,15 @@ Essa página tem como objetivo documentar e definir os requisitos do projeto.
 
 ### Tela
 
-<p align="center">
-
 **Antes de efetuar o Login**
 
 <img src="https://raw.githubusercontent.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/main/docs/Telas_Teste/Login.PNG" alt="tela">
 
----
+<hr>
 
 **Depois de efetuar o Login**
 
 <img src="https://raw.githubusercontent.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/main/docs/Telas_Teste/Tela_inicial_do_Perfil.PNG" alt="tela">
-
-</p>
 
 ## UH02 - Visualizar formulário
 
@@ -145,19 +141,15 @@ Essa página tem como objetivo documentar e definir os requisitos do projeto.
 
 ### Tela
 
-<p align="center">
-
 **Ao clicar num formulário existente**
 
 <img src="https://raw.githubusercontent.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/main/docs/Telas_Teste/Ver_Forms_criados.PNG" alt="tela">
 
----
+<hr>
 
 **Visualizar Formulário**
 
 <img src="https://raw.githubusercontent.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/main/docs/Telas_Teste/Visualizar_form.PNG" alt="tela">
-
-</p>
 
 ## UH03 - Visualizar pasta
 
@@ -177,19 +169,15 @@ Essa página tem como objetivo documentar e definir os requisitos do projeto.
 
 ### Tela
 
-<p align="center">
-
 **Clicar numa pasta**
 
 <img src="https://raw.githubusercontent.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/main/docs/Telas_Teste/Visualizar_pastas_criadas.PNG" alt="tela">
 
----
+<hr>
 
 **Visualizar uma pasta**
 
 <img src="https://raw.githubusercontent.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/main/docs/Telas_Teste/Arquivos_na_pasta.PNG" alt="tela">
-
-</p>
 
 ## UH04 - Visualizar arquivo
 
@@ -209,19 +197,15 @@ Essa página tem como objetivo documentar e definir os requisitos do projeto.
 
 ### Tela
 
-<p align="center">
-
 **Clicar num arquivo**
 
 <img src="https://raw.githubusercontent.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/main/docs/Telas_Teste/Arquivos_na_pasta.PNG" alt="tela">
 
----
+<hr>
 
 **Visualizar um arquivo**
 
 <img src="https://raw.githubusercontent.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/main/docs/Telas_Teste/Visualizar_Deletar_Arq.PNG" alt="tela">
-
-</p>
 
 ## UH05 - Cadastro de usuário
 
@@ -241,19 +225,15 @@ Essa página tem como objetivo documentar e definir os requisitos do projeto.
 
 ### Tela
 
-<p align="center">
-
 **Clicar em "Sign Up"**
 
 <img src="https://raw.githubusercontent.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/main/docs/Telas_Teste/Tela_inicial.PNG" alt="tela">
 
----
+<hr>
 
 **Tela de Cadastro**
 
 <img src="https://raw.githubusercontent.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/main/docs/Telas_Teste/Tela_de_cadastro.PNG" alt="tela">
-
-</p>
 
 ## UH06 - Opção de deslogar
 
@@ -273,19 +253,15 @@ Essa página tem como objetivo documentar e definir os requisitos do projeto.
 
 ### Tela
 
-<p align="center">
-
 **Clicar na Setinha**
 
 <img src="https://raw.githubusercontent.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/main/docs/Telas_Teste/Sair_da_aplicacao.PNG" alt="tela">
 
----
+<hr>
 
 **Logout - Retorna à tela inicial**
 
 <img src="https://raw.githubusercontent.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/main/docs/Telas_Teste/Tela_inicial.PNG" alt="tela">
-
-</p>
 
 ## UH07 - Criar nova nota
 
@@ -305,19 +281,15 @@ Essa página tem como objetivo documentar e definir os requisitos do projeto.
 
 ### Tela
 
-<p align="center">
-
 **parte1**
 
 <img src="" alt="tela">
 
----
+<hr>
 
 **parte2**
 
 <img src="" alt="tela">
-
-</p>
 
 ## UH08 - Cancelar a criação de uma nova nota
 
@@ -337,19 +309,15 @@ Essa página tem como objetivo documentar e definir os requisitos do projeto.
 
 ### Tela
 
-<p align="center">
-
 **parte1**
 
 <img src="" alt="tela">
 
----
+<hr>
 
 **parte2**
 
 <img src="" alt="tela">
-
-</p>
 
 ## UH09 - Editar uma nota existente
 
@@ -369,19 +337,15 @@ Essa página tem como objetivo documentar e definir os requisitos do projeto.
 
 ### Tela
 
-<p align="center">
-
 **parte1**
 
 <img src="" alt="tela">
 
----
+<hr>
 
 **parte2**
 
 <img src="" alt="tela">
-
-</p>
 
 ## UH10 - Excluir uma nota
 
@@ -401,19 +365,15 @@ Essa página tem como objetivo documentar e definir os requisitos do projeto.
 
 ### Tela
 
-<p align="center">
-
 **parte1**
 
 <img src="" alt="tela">
 
----
+<hr>
 
 **parte2**
 
 <img src="" alt="tela">
-
-</p>
 
 ## UH11 - Visualizar nota
 
@@ -433,19 +393,15 @@ Essa página tem como objetivo documentar e definir os requisitos do projeto.
 
 ### Tela
 
-<p align="center">
-
 **parte1**
 
 <img src="" alt="tela">
 
----
+<hr>
 
 **parte2**
 
 <img src="" alt="tela">
-
-</p>
 
 ## UH12 - Criar um formulário (parte 1)
 
@@ -465,19 +421,15 @@ Essa página tem como objetivo documentar e definir os requisitos do projeto.
 
 ### Tela
 
-<p align="center">
-
 **parte1**
 
 <img src="" alt="tela">
 
----
+<hr>
 
 **parte2**
 
 <img src="" alt="tela">
-
-</p>
 
 ## UH13 - Cancelar a criação de um formulário
 
@@ -497,19 +449,15 @@ Essa página tem como objetivo documentar e definir os requisitos do projeto.
 
 ### Tela
 
-<p align="center">
-
 **parte1**
 
 <img src="" alt="tela">
 
----
+<hr>
 
 **parte2**
 
 <img src="" alt="tela">
-
-</p>
 
 ## UH14 - Editar um formulário
 
@@ -529,19 +477,15 @@ Essa página tem como objetivo documentar e definir os requisitos do projeto.
 
 ### Tela
 
-<p align="center">
-
 **parte1**
 
 <img src="" alt="tela">
 
----
+<hr>
 
 **parte2**
 
 <img src="" alt="tela">
-
-</p>
 
 ## UH15 - Deletar um formulário
 
@@ -561,19 +505,15 @@ Essa página tem como objetivo documentar e definir os requisitos do projeto.
 
 ### Tela
 
-<p align="center">
-
 **parte1**
 
 <img src="" alt="tela">
 
----
+<hr>
 
 **parte2**
 
 <img src="" alt="tela">
-
-</p>
 
 ## UH16 - Cancelar a edição de um formulário
 
@@ -593,19 +533,15 @@ Essa página tem como objetivo documentar e definir os requisitos do projeto.
 
 ### Tela
 
-<p align="center">
-
 **parte1**
 
 <img src="" alt="tela">
 
----
+<hr>
 
 **parte2**
 
 <img src="" alt="tela">
-
-</p>
 
 ## UH17 - Visualizar formulário
 
@@ -625,19 +561,15 @@ Essa página tem como objetivo documentar e definir os requisitos do projeto.
 
 ### Tela
 
-<p align="center">
-
 **parte1**
 
 <img src="" alt="tela">
 
----
+<hr>
 
 **parte2**
 
 <img src="" alt="tela">
-
-</p>
 
 ## UH18 - Criar pastas no sistema
 
@@ -657,19 +589,15 @@ Essa página tem como objetivo documentar e definir os requisitos do projeto.
 
 ### Tela
 
-<p align="center">
-
 **parte1**
 
 <img src="" alt="tela">
 
----
+<hr>
 
 **parte2**
 
 <img src="" alt="tela">
-
-</p>
 
 ## UH19 - Realizar upload de arquivos nas notas
 
@@ -689,19 +617,15 @@ Essa página tem como objetivo documentar e definir os requisitos do projeto.
 
 ### Tela
 
-<p align="center">
-
 **parte1**
 
 <img src="" alt="tela">
 
----
+<hr>
 
 **parte2**
 
 <img src="" alt="tela">
-
-</p>
 
 ## UH20 - Visualizar arquivos em uma pasta
 
@@ -721,19 +645,15 @@ Essa página tem como objetivo documentar e definir os requisitos do projeto.
 
 ### Tela
 
-<p align="center">
-
 **parte1**
 
 <img src="" alt="tela">
 
----
+<hr>
 
 **parte2**
 
 <img src="" alt="tela">
-
-</p>
 
 ## UH21 - Deletar arquivo em uma pasta
 
@@ -753,19 +673,15 @@ Essa página tem como objetivo documentar e definir os requisitos do projeto.
 
 ### Tela
 
-<p align="center">
-
 **parte1**
 
 <img src="" alt="tela">
 
----
+<hr>
 
 **parte2**
 
 <img src="" alt="tela">
-
-</p>
 
 ## UH22 - Voltar à tela inicial
 
@@ -785,19 +701,15 @@ Essa página tem como objetivo documentar e definir os requisitos do projeto.
 
 ### Tela
 
-<p align="center">
-
 **parte1**
 
 <img src="" alt="tela">
 
----
+<hr>
 
 **parte2**
 
 <img src="" alt="tela">
-
-</p>
 
 ## UH23 - Confirmar cadastro
 
@@ -817,19 +729,15 @@ Essa página tem como objetivo documentar e definir os requisitos do projeto.
 
 ### Tela
 
-<p align="center">
-
 **parte1**
 
 <img src="" alt="tela">
 
----
+<hr>
 
 **parte2**
 
 <img src="" alt="tela">
-
-</p>
 
 ## UH24 - Cancelar edição de nota
 
@@ -849,19 +757,15 @@ Essa página tem como objetivo documentar e definir os requisitos do projeto.
 
 ### Tela
 
-<p align="center">
-
 **parte1**
 
 <img src="" alt="tela">
 
----
+<hr>
 
 **parte2**
 
 <img src="" alt="tela">
-
-</p>
 
 ## UH25 - Upload de arquivos em uma pasta
 
@@ -881,19 +785,15 @@ Essa página tem como objetivo documentar e definir os requisitos do projeto.
 
 ### Tela
 
-<p align="center">
-
 **parte1**
 
 <img src="" alt="tela">
 
----
+<hr>
 
 **parte2**
 
 <img src="" alt="tela">
-
-</p>
 
 ## UH26 - Criar formulário (Parte 2)
 
@@ -913,19 +813,15 @@ Essa página tem como objetivo documentar e definir os requisitos do projeto.
 
 ### Tela
 
-<p align="center">
-
 **parte1**
 
 <img src="" alt="tela">
 
----
+<hr>
 
 **parte2**
 
 <img src="" alt="tela">
-
-</p>
 
 ## UH27 - <Titulo>
 
@@ -945,23 +841,17 @@ Essa página tem como objetivo documentar e definir os requisitos do projeto.
 
 ### Tela
 
-<p align="center">
-
 **parte1**
 
 <img src="" alt="tela">
 
----
+<hr>
 
 **parte2**
 
 <img src="" alt="tela">
 
-</p>
-
 # Matriz CRUD
-
-<p align="center">
 
 | FUNCIONALIDADE / ENTIDADE    | USUÁRIO | NOTA  | FORMULÁRIO | PASTAS | ARQUIVOS |
 | ---------------------------- | :-----: | :---: | :--------: | :----: | :------: |
@@ -986,11 +876,7 @@ Essa página tem como objetivo documentar e definir os requisitos do projeto.
 | Adicionar arquivos na pasta  |         |       |            |        |          |
 | Deletar arquivos da pasta    |         |       |            |        |          |
 
-</p>
-
 # Matriz Perfil
-
-<p align="center">
 
 | **FUNCIONALIDADE / PERFIL**  | **USUÁRIO** |
 | ---------------------------- | :---------: |
@@ -1014,8 +900,6 @@ Essa página tem como objetivo documentar e definir os requisitos do projeto.
 | Visualizar arquivos da pasta |      x      |
 | Adicionar arquivos na pasta  |      x      |
 | Deletar arquivos da pasta    |      x      |
-
-</p>
 
 # Requisitos
 
