@@ -90,19 +90,19 @@ Essa página tem como objetivo documentar e definir os requisitos do projeto.
 
 ## UH01 - Efetuar login válido
 
-**Como** um usuário do sistema
+-  **Como** um usuário do sistema
 
-**Eu gostaria de** me autenticar
+-  **Eu gostaria de** me autenticar
 
-**para** poder usar as funcionalidades do sistema
+-  **para** poder usar as funcionalidades do sistema
 
 ### Teste de Aceitação
 
-**Dado** o usuário esteja na tela de login, e tenha inserido o email e senha corretos
+-  **Dado** o usuário esteja na tela de login, e tenha inserido o email e senha corretos
 
-**Quando** o usuário clicar no botão “Entrar”
+-  **Quando** o usuário clicar no botão “Entrar”
 
-**Então** o app deve abrir a tela de “Your Archive”
+-  **Então** o app deve abrir a tela de “Your Archive”
 
 ### Tela
 
@@ -118,19 +118,19 @@ Essa página tem como objetivo documentar e definir os requisitos do projeto.
 
 ## UH02 - Visualizar formulário
 
-**Como** um usuário do sistema
+-  **Como** um usuário do sistema
 
-**Eu gostaria de** visualizar meus formulários
+-  **Eu gostaria de** visualizar meus formulários
 
-**para** (não especificado)
+-  **para** (não especificado)
 
 ### Teste de Aceitação
 
-**Dado** que o usuário esteja na tela "Your Archive"
+-  **Dado** que o usuário esteja na tela "Your Archive"
 
-**Quando** clicar em um formulário existente
+-  **Quando** clicar em um formulário existente
 
-**Então** deve ser aberta uma tela contendo o formulário. Essa tela deve ter um botão "Editar" que abra uma tela que permita o usuário editar o formulário
+-  **Então** deve ser aberta uma tela contendo o formulário. Essa tela deve ter um botão "Editar" que abra uma tela que permita o usuário editar o formulário
 
 ### Tela
 
@@ -146,19 +146,19 @@ Essa página tem como objetivo documentar e definir os requisitos do projeto.
 
 ## UH03 - Visualizar pasta
 
-**Como** um usuário do sistema
+-  **Como** um usuário do sistema
 
-**Eu gostaria de** visualizar minhas pastas
+-  **Eu gostaria de** visualizar minhas pastas
 
-**para** poder visualizar e gerenciar os arquivos presentes nelas, ou adicionar novos arquivos
+-  **para** poder visualizar e gerenciar os arquivos presentes nelas, ou adicionar novos arquivos
 
 ### Teste de Aceitação
 
-**Dado** que o usuário esteja na tela de "Your Archive"
+-  **Dado** que o usuário esteja na tela de "Your Archive"
 
-**Quando** clicar em uma pasta
+-  **Quando** clicar em uma pasta
 
-**Então** a pasta deve ser aberta. Essa tela deve conter o nome da pasta acompanhado de um ícone e da data de criação; pode conter uma lista de arquivos; e deve possuir um botão de upload de arquivo
+-  **Então** a pasta deve ser aberta. Essa tela deve conter o nome da pasta acompanhado de um ícone e da data de criação; pode conter uma lista de arquivos; e deve possuir um botão de upload de arquivo
 
 ### Tela
 
@@ -174,19 +174,19 @@ Essa página tem como objetivo documentar e definir os requisitos do projeto.
 
 ## UH04 - Visualizar arquivo
 
-**Como** um usuário do sistema
+-  **Como** um usuário do sistema
 
-**Eu gostaria de** visualizar meus arquivos
+-  **Eu gostaria de** visualizar meus arquivos
 
-**para** poder acessar em outros dispositivos ou liberar espaço no meu dispositivo
+-  **para** poder acessar em outros dispositivos ou liberar espaço no meu dispositivo
 
 ### Teste de Aceitação
 
-**Dado** que o usuário tenha entrado numa pasta
+-  **Dado** que o usuário tenha entrado numa pasta
 
-**Quando** clicar em um arquivo
+-  **Quando** clicar em um arquivo
 
-**Então** deve ser aberta uma tela que conterá o nome do arquivo acompanhado de um ícone, e o arquivo em si, seja uma imagem, ou um áudio. Essa tela deverá conter também um botão para deletar esse arquivo
+-  **Então** deve ser aberta uma tela que conterá o nome do arquivo acompanhado de um ícone, e o arquivo em si, seja uma imagem, ou um áudio. Essa tela deverá conter também um botão para deletar esse arquivo
 
 ### Tela
 
@@ -202,19 +202,19 @@ Essa página tem como objetivo documentar e definir os requisitos do projeto.
 
 ## UH05 - Cadastro de usuário
 
-**Como** um usuário do sistema
+-  **Como** um usuário do sistema
 
-**Eu gostaria de** eu gostaria de​ informar meus dados na tela de cadastro
+-  **Eu gostaria de** eu gostaria de​ informar meus dados na tela de cadastro
 
-**para** que eu possa realizar o meu cadastro
+-  **para** que eu possa realizar o meu cadastro
 
 ### Teste de Aceitação
 
-**Dado** que um usuário esteja na tela inicial (a que é mostrada assim que o app é aberto)
+-  **Dado** que um usuário esteja na tela inicial (a que é mostrada assim que o app é aberto)
 
-**Quando** clicar em "Sign Up"
+-  **Quando** clicar em "Sign Up"
 
-**Então** deve ser aberta uma tela para cadastro de usuário, que deve conter os campos de Nome, Email, Confirmar Email, Senha, Confirmar senha e um botão "Cadastrar" para efetivar o cadastro
+-  **Então** deve ser aberta uma tela para cadastro de usuário, que deve conter os campos de Nome, Email, Confirmar Email, Senha, Confirmar senha e um botão "Cadastrar" para efetivar o cadastro
 
 ### Tela
 
@@ -230,19 +230,19 @@ Essa página tem como objetivo documentar e definir os requisitos do projeto.
 
 ## UH06 - Opção de deslogar
 
-**Como** um usuário do sistema
+-  **Como** um usuário do sistema
 
-**Eu gostaria de** ter a opção de deslogar
+-  **Eu gostaria de** ter a opção de deslogar
 
-**para** que eu possa sair da aplicação
+-  **para** que eu possa sair da aplicação
 
 ### Teste de Aceitação
 
-**Dado** que o usuário esteja na tela "Your Archive"
+-  **Dado** que o usuário esteja na tela "Your Archive"
 
-**Quando** clicar num botão de "setinha para esquerda" no canto esquerdo superior da tela
+-  **Quando** clicar num botão de "setinha para esquerda" no canto esquerdo superior da tela
 
-**Então** a aplicação retornará para a tela de login
+-  **Então** a aplicação retornará para a tela de login
 
 ### Tela
 
@@ -258,19 +258,19 @@ Essa página tem como objetivo documentar e definir os requisitos do projeto.
 
 ## UH07 - Criar nova nota
 
-**Como** um usuário do sistema
+-  **Como** um usuário do sistema
 
-**Eu gostaria de**
+-  **Eu gostaria de**
 
-**para**
+-  **para**
 
 ### Teste de Aceitação
 
-**Dado**
+-  **Dado**
 
-**Quando**
+-  **Quando**
 
-**Então**
+-  **Então**
 
 ### Tela
 
@@ -286,19 +286,19 @@ Essa página tem como objetivo documentar e definir os requisitos do projeto.
 
 ## UH08 - Cancelar a criação de uma nova nota
 
-**Como** um usuário do sistema
+-  **Como** um usuário do sistema
 
-**Eu gostaria de**
+-  **Eu gostaria de**
 
-**para**
+-  **para**
 
 ### Teste de Aceitação
 
-**Dado**
+-  **Dado**
 
-**Quando**
+-  **Quando**
 
-**Então**
+-  **Então**
 
 ### Tela
 
@@ -314,19 +314,19 @@ Essa página tem como objetivo documentar e definir os requisitos do projeto.
 
 ## UH09 - Editar uma nota existente
 
-**Como** um usuário do sistema
+-  **Como** um usuário do sistema
 
-**Eu gostaria de**
+-  **Eu gostaria de**
 
-**para**
+-  **para**
 
 ### Teste de Aceitação
 
-**Dado**
+-  **Dado**
 
-**Quando**
+-  **Quando**
 
-**Então**
+-  **Então**
 
 ### Tela
 
@@ -342,19 +342,19 @@ Essa página tem como objetivo documentar e definir os requisitos do projeto.
 
 ## UH10 - Excluir uma nota
 
-**Como** um usuário do sistema
+-  **Como** um usuário do sistema
 
-**Eu gostaria de**
+-  **Eu gostaria de**
 
-**para**
+-  **para**
 
 ### Teste de Aceitação
 
-**Dado**
+-  **Dado**
 
-**Quando**
+-  **Quando**
 
-**Então**
+-  **Então**
 
 ### Tela
 
@@ -370,19 +370,19 @@ Essa página tem como objetivo documentar e definir os requisitos do projeto.
 
 ## UH11 - Visualizar nota
 
-**Como** um usuário do sistema
+-  **Como** um usuário do sistema
 
-**Eu gostaria de**
+-  **Eu gostaria de**
 
-**para**
+-  **para**
 
 ### Teste de Aceitação
 
-**Dado**
+-  **Dado**
 
-**Quando**
+-  **Quando**
 
-**Então**
+-  **Então**
 
 ### Tela
 
@@ -398,19 +398,19 @@ Essa página tem como objetivo documentar e definir os requisitos do projeto.
 
 ## UH12 - Criar um formulário (parte 1)
 
-**Como** um usuário do sistema
+-  **Como** um usuário do sistema
 
-**Eu gostaria de**
+-  **Eu gostaria de**
 
-**para**
+-  **para**
 
 ### Teste de Aceitação
 
-**Dado**
+-  **Dado**
 
-**Quando**
+-  **Quando**
 
-**Então**
+-  **Então**
 
 ### Tela
 
@@ -426,19 +426,19 @@ Essa página tem como objetivo documentar e definir os requisitos do projeto.
 
 ## UH13 - Cancelar a criação de um formulário
 
-**Como** um usuário do sistema
+-  **Como** um usuário do sistema
 
-**Eu gostaria de**
+-  **Eu gostaria de**
 
-**para**
+-  **para**
 
 ### Teste de Aceitação
 
-**Dado**
+-  **Dado**
 
-**Quando**
+-  **Quando**
 
-**Então**
+-  **Então**
 
 ### Tela
 
@@ -454,19 +454,19 @@ Essa página tem como objetivo documentar e definir os requisitos do projeto.
 
 ## UH14 - Editar um formulário
 
-**Como** um usuário do sistema
+-  **Como** um usuário do sistema
 
-**Eu gostaria de**
+-  **Eu gostaria de**
 
-**para**
+-  **para**
 
 ### Teste de Aceitação
 
-**Dado**
+-  **Dado**
 
-**Quando**
+-  **Quando**
 
-**Então**
+-  **Então**
 
 ### Tela
 
@@ -482,19 +482,19 @@ Essa página tem como objetivo documentar e definir os requisitos do projeto.
 
 ## UH15 - Deletar um formulário
 
-**Como** um usuário do sistema
+-  **Como** um usuário do sistema
 
-**Eu gostaria de**
+-  **Eu gostaria de**
 
-**para**
+-  **para**
 
 ### Teste de Aceitação
 
-**Dado**
+-  **Dado**
 
-**Quando**
+-  **Quando**
 
-**Então**
+-  **Então**
 
 ### Tela
 
@@ -510,19 +510,19 @@ Essa página tem como objetivo documentar e definir os requisitos do projeto.
 
 ## UH16 - Cancelar a edição de um formulário
 
-**Como** um usuário do sistema
+-  **Como** um usuário do sistema
 
-**Eu gostaria de**
+-  **Eu gostaria de**
 
-**para**
+-  **para**
 
 ### Teste de Aceitação
 
-**Dado**
+-  **Dado**
 
-**Quando**
+-  **Quando**
 
-**Então**
+-  **Então**
 
 ### Tela
 
@@ -538,19 +538,19 @@ Essa página tem como objetivo documentar e definir os requisitos do projeto.
 
 ## UH17 - Visualizar formulário
 
-**Como** um usuário do sistema
+-  **Como** um usuário do sistema
 
-**Eu gostaria de**
+-  **Eu gostaria de**
 
-**para**
+-  **para**
 
 ### Teste de Aceitação
 
-**Dado**
+-  **Dado**
 
-**Quando**
+-  **Quando**
 
-**Então**
+-  **Então**
 
 ### Tela
 
@@ -566,19 +566,19 @@ Essa página tem como objetivo documentar e definir os requisitos do projeto.
 
 ## UH18 - Criar pastas no sistema
 
-**Como** um usuário do sistema
+-  **Como** um usuário do sistema
 
-**Eu gostaria de**
+-  **Eu gostaria de**
 
-**para**
+-  **para**
 
 ### Teste de Aceitação
 
-**Dado**
+-  **Dado**
 
-**Quando**
+-  **Quando**
 
-**Então**
+-  **Então**
 
 ### Tela
 
@@ -594,19 +594,19 @@ Essa página tem como objetivo documentar e definir os requisitos do projeto.
 
 ## UH19 - Realizar upload de arquivos nas notas
 
-**Como** um usuário do sistema
+-  **Como** um usuário do sistema
 
-**Eu gostaria de**
+-  **Eu gostaria de**
 
-**para**
+-  **para**
 
 ### Teste de Aceitação
 
-**Dado**
+-  **Dado**
 
-**Quando**
+-  **Quando**
 
-**Então**
+-  **Então**
 
 ### Tela
 
@@ -622,19 +622,19 @@ Essa página tem como objetivo documentar e definir os requisitos do projeto.
 
 ## UH20 - Visualizar arquivos em uma pasta
 
-**Como** um usuário do sistema
+-  **Como** um usuário do sistema
 
-**Eu gostaria de**
+-  **Eu gostaria de**
 
-**para**
+-  **para**
 
 ### Teste de Aceitação
 
-**Dado**
+-  **Dado**
 
-**Quando**
+-  **Quando**
 
-**Então**
+-  **Então**
 
 ### Tela
 
@@ -650,19 +650,19 @@ Essa página tem como objetivo documentar e definir os requisitos do projeto.
 
 ## UH21 - Deletar arquivo em uma pasta
 
-**Como** um usuário do sistema
+-  **Como** um usuário do sistema
 
-**Eu gostaria de**
+-  **Eu gostaria de**
 
-**para**
+-  **para**
 
 ### Teste de Aceitação
 
-**Dado**
+-  **Dado**
 
-**Quando**
+-  **Quando**
 
-**Então**
+-  **Então**
 
 ### Tela
 
@@ -678,19 +678,19 @@ Essa página tem como objetivo documentar e definir os requisitos do projeto.
 
 ## UH22 - Voltar à tela inicial
 
-**Como** um usuário do sistema
+-  **Como** um usuário do sistema
 
-**Eu gostaria de**
+-  **Eu gostaria de**
 
-**para**
+-  **para**
 
 ### Teste de Aceitação
 
-**Dado**
+-  **Dado**
 
-**Quando**
+-  **Quando**
 
-**Então**
+-  **Então**
 
 ### Tela
 
@@ -706,19 +706,19 @@ Essa página tem como objetivo documentar e definir os requisitos do projeto.
 
 ## UH23 - Confirmar cadastro
 
-**Como** um usuário do sistema
+-  **Como** um usuário do sistema
 
-**Eu gostaria de**
+-  **Eu gostaria de**
 
-**para**
+-  **para**
 
 ### Teste de Aceitação
 
-**Dado**
+-  **Dado**
 
-**Quando**
+-  **Quando**
 
-**Então**
+-  **Então**
 
 ### Tela
 
@@ -734,19 +734,19 @@ Essa página tem como objetivo documentar e definir os requisitos do projeto.
 
 ## UH24 - Cancelar edição de nota
 
-**Como** um usuário do sistema
+-  **Como** um usuário do sistema
 
-**Eu gostaria de**
+-  **Eu gostaria de**
 
-**para**
+-  **para**
 
 ### Teste de Aceitação
 
-**Dado**
+-  **Dado**
 
-**Quando**
+-  **Quando**
 
-**Então**
+-  **Então**
 
 ### Tela
 
@@ -762,19 +762,19 @@ Essa página tem como objetivo documentar e definir os requisitos do projeto.
 
 ## UH25 - Upload de arquivos em uma pasta
 
-**Como** um usuário do sistema
+-  **Como** um usuário do sistema
 
-**Eu gostaria de**
+-  **Eu gostaria de**
 
-**para**
+-  **para**
 
 ### Teste de Aceitação
 
-**Dado**
+-  **Dado**
 
-**Quando**
+-  **Quando**
 
-**Então**
+-  **Então**
 
 ### Tela
 
@@ -790,19 +790,19 @@ Essa página tem como objetivo documentar e definir os requisitos do projeto.
 
 ## UH26 - Criar formulário (Parte 2)
 
-**Como** um usuário do sistema
+-  **Como** um usuário do sistema
 
-**Eu gostaria de**
+-  **Eu gostaria de**
 
-**para**
+-  **para**
 
 ### Teste de Aceitação
 
-**Dado**
+-  **Dado**
 
-**Quando**
+-  **Quando**
 
-**Então**
+-  **Então**
 
 ### Tela
 
