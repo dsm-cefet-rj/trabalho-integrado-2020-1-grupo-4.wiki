@@ -80,15 +80,8 @@
   - [UH26 - Criar formulário (Parte 2)](#uh26---criar-formulário-parte-2)
     - [Teste de Aceitação](#teste-de-aceitação-25)
     - [Tela](#tela-25)
-  - [UH27 - <Titulo>](#uh27---titulo)
-    - [Teste de Aceitação](#teste-de-aceitação-26)
-    - [Tela](#tela-26)
 - [Matriz CRUD](#matriz-crud)
 - [Matriz Perfil](#matriz-perfil)
-- [Requisitos](#requisitos)
-  - [Funcionais](#funcionais)
-  - [Não Funcionais](#não-funcionais)
-  - [Casos de Uso](#casos-de-uso)
 # Introdução
 
 Essa página tem como objetivo documentar e definir os requisitos do projeto.
@@ -823,34 +816,6 @@ Essa página tem como objetivo documentar e definir os requisitos do projeto.
 
 <img src="" alt="tela">
 
-## UH27 - <Titulo>
-
-**Como** um usuário do sistema
-
-**Eu gostaria de**
-
-**para**
-
-### Teste de Aceitação
-
-**Dado**
-
-**Quando**
-
-**Então**
-
-### Tela
-
-**parte1**
-
-<img src="" alt="tela">
-
-<hr>
-
-**parte2**
-
-<img src="" alt="tela">
-
 # Matriz CRUD
 
 | FUNCIONALIDADE / ENTIDADE    | USUÁRIO | NOTA  | FORMULÁRIO | PASTAS | ARQUIVOS |
@@ -900,11 +865,3 @@ Essa página tem como objetivo documentar e definir os requisitos do projeto.
 | Visualizar arquivos da pasta |      x      |
 | Adicionar arquivos na pasta  |      x      |
 | Deletar arquivos da pasta    |      x      |
-
-# Requisitos
-
-## Funcionais
-
-## Não Funcionais
-
-## Casos de Uso
