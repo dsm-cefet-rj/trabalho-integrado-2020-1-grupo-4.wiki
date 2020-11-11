@@ -7,6 +7,6 @@ então deve ser aberta uma tela contendo o formulário. Essa tela deve ter um bo
 
 #### Protótipo <br/> 
 **Ao clicar num formulário existente** <br>
-![](https://raw.githubusercontent.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/main/docs/Telas_Teste/Ver_Forms_criados.PNG) <br><br>
+![](https://raw.githubusercontent.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/main/front-end/docs/Telas_Teste/Ver_Forms_criados.PNG) <br><br>
 **Visualizar Formulário** <br>
-![](https://raw.githubusercontent.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/main/docs/Telas_Teste/Visualizar_form.PNG)
+![](https://raw.githubusercontent.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/main/front-end/docs/Telas_Teste/Visualizar_form.PNG)
