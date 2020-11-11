@@ -7,6 +7,6 @@ então o usuário poderá ver sua nota editada na lista de notas existentes.  <b
 
 ### Protótipo
 **visualizar nota** <br>
-![](https://raw.githubusercontent.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/main/docs/Telas_Teste/Visualizar_nota.PNG) <br><br>
+![](https://raw.githubusercontent.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/main/front-end/docs/Telas_Teste/Visualizar_nota.PNG) <br><br>
 **Editar e salvar nota** <br>
-![](https://raw.githubusercontent.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/main/docs/Telas_Teste/Ver_lista_notas_criadas.PNG)
+![](https://raw.githubusercontent.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/main/front-end/docs/Telas_Teste/Ver_lista_notas_criadas.PNG)
