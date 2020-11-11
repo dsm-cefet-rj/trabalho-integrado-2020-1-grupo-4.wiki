@@ -6,9 +6,9 @@ quando clicar em "Deletar" <br/>
 então a aplicação retorna para a raiz da pasta,e o arquivo é removido. <br/>
 
 **Clicar num arquivo** <br>
-![](https://raw.githubusercontent.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/main/docs/Telas_Teste/Visualizar_Deletar_Arq.PNG) <br><br>
+![](https://raw.githubusercontent.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/main/front-end/docs/Telas_Teste/Visualizar_Deletar_Arq.PNG) <br><br>
 **Retornar à raiz da pasta e deletar o arquivo.** <br>
-![](https://raw.githubusercontent.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/main/docs/Telas_Teste/Pasta_apos_deletar_arquivo.png)
+![](https://raw.githubusercontent.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/main/front-end/docs/Telas_Teste/Pasta_apos_deletar_arquivo.png)
 
 
 
