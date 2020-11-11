@@ -1,4 +1,4 @@
-**Caso 8: Criar uma nova nota**
+**Caso 8: Criar uma nova nota** <br>
 **História:** Como​ um usuário do sistema, eu gostaria de​ poder criar uma nova nota para​ que eu possa anotar as coisas que preciso. <br/>
 **Especificação de Teste:** <br/>
 Dado que um usuário esteja na tela de criar nota <br/>
