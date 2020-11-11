@@ -7,8 +7,8 @@ então o app deve mostrar um alert mostrando que o cadastro foi confirmado. <br/
 
 ### Protótipo
 **Efetuar Cadastro** <br>
-![](https://raw.githubusercontent.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/main/docs/Telas_Teste/Tela_de_cadastro.PNG)
+![](https://raw.githubusercontent.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/main/front-end/docs/Telas_Teste/Tela_de_cadastro.PNG)
 <br><br>
 **Confirmar Cadastro** <br>
-![](https://raw.githubusercontent.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/main/docs/Telas_Teste/Tela_de_Confirmacao_cadastro.PNG)
+![](https://raw.githubusercontent.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/main/front-end/docs/Telas_Teste/Tela_de_Confirmacao_cadastro.PNG)
 
