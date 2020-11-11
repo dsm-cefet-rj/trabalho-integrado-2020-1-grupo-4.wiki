@@ -33,7 +33,7 @@ Caso vejam algum erro aqui na página ou no conteúdo, por favor me avisem que e
 
 ## T01 - Tela inicial <a name="inicial"></a>
 
-![](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/blob/main/front-end/docs/Imagens/Guia_de_ids/01-Tela_Inicial.png)
+![](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/blob/main/front-end/docs/Guia_de_ids/01-Tela_Inicial.png)
 
 | Id       | Tipo  | Tela | Descrição         |
 |----------|-------|------|-------------------|
@@ -42,7 +42,7 @@ Caso vejam algum erro aqui na página ou no conteúdo, por favor me avisem que e
 
 ## T02 - Tela de Cadastro <a name="cadastro"></a>
 
-![](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/blob/main/front-end/Imagens/Guia_de_ids/02-Tela_Cadastro.png)
+![](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/blob/main/front-end/docs/Guia_de_ids/02-Tela_Cadastro.png)
 
 | botao_03 | Botão               | T02 | Botão de retorno                                      |
 |----------|---------------------|-----|-------------------------------------------------------|
@@ -56,7 +56,7 @@ Caso vejam algum erro aqui na página ou no conteúdo, por favor me avisem que e
 
 ## T03 - Tela de Login <a name="login"></a>
 
-![](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/blob/main/front-end/Imagens/Guia_de_ids/03-Tela_Login.png)
+![](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/blob/main/front-end/docs/Guia_de_ids/03-Tela_Login.png)
 
 | Id       | Tipo                | Tela | Descrição        |
 |----------|---------------------|------|------------------|
@@ -66,7 +66,7 @@ Caso vejam algum erro aqui na página ou no conteúdo, por favor me avisem que e
 
 ## T04 - Tela Principal <a name="principal"></a>
 
-![](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/blob/main/front-end/Imagens/Guia_de_ids/04-Tela_Principal.png)
+![](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/blob/main/front-end/docs/Guia_de_ids/04-Tela_Principal.png)
 
 | Id        | Tipo   | Tela | Descrição                              |
 |-----------|--------|------|----------------------------------------|
@@ -80,7 +80,7 @@ Caso vejam algum erro aqui na página ou no conteúdo, por favor me avisem que e
 
 ## T05 - Tela de Edições de Notas <a name="notasW"></a>
 
-![](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/blob/main/front-end/Imagens/Guia_de_ids/05-Nota_W.png)
+![](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/blob/main/front-end/docs/Guia_de_ids/05-Nota_W.png)
 
 | Id        | Tipo                | Tela | Descrição                  |
 |-----------|---------------------|------|----------------------------|
@@ -94,7 +94,7 @@ Caso vejam algum erro aqui na página ou no conteúdo, por favor me avisem que e
 
 ## T06 - Tela de Leitura de Notas <a name="notasR"></a>
 
-![](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/blob/main/front-end/Imagens/Guia_de_ids/06-Notas_R.png)
+![](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/blob/main/front-end/docs/Guia_de_ids/06-Notas_R.png)
 
 | Id        | Tipo   | Tela | Descrição                |
 |-----------|--------|------|--------------------------|
@@ -104,7 +104,7 @@ Caso vejam algum erro aqui na página ou no conteúdo, por favor me avisem que e
 
 ## T07 - Tela de Templates de Formulários <a name="formsT"></a>
 
-![](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/blob/main/front-end/Imagens/Guia_de_ids/07-Forms_Templates.png)
+![](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/blob/main/front-end/docs/Guia_de_ids/07-Forms_Templates.png)
 
 | Id       | Tipo   | Tela | Descrição                          |
 |----------|--------|------|------------------------------------|
@@ -118,7 +118,7 @@ Caso vejam algum erro aqui na página ou no conteúdo, por favor me avisem que e
 
 ## T08 - Tela de Edição de Formulários <a name="formsW"></a>
 
-![](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/blob/main/front-end/Imagens/Guia_de_ids/08-Forms_W.png)
+![](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/blob/main/front-end/docs/Guia_de_ids/08-Forms_W.png)
 
 | Id       | Tipo                | Tela | Descrição                                           |
 |----------|---------------------|------|-----------------------------------------------------|
@@ -136,7 +136,7 @@ Caso vejam algum erro aqui na página ou no conteúdo, por favor me avisem que e
 
 ## T09 - Tela de Leitura de Formulários <a name="formsR"></a>
 
-![](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/blob/main/front-end/Imagens/Guia_de_ids/09-Forms_R.png)
+![](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/blob/main/front-end/docs/Guia_de_ids/09-Forms_R.png)
 
 | Id       | Tipo  | Tela | Descrição                      |
 |----------|-------|------|--------------------------------|
@@ -145,7 +145,7 @@ Caso vejam algum erro aqui na página ou no conteúdo, por favor me avisem que e
 
 ## T10 - Tela do Conteúdo de uma Pasta <a name="folder"></a>
 
-![](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/blob/main/front-end/Imagens/Guia_de_ids/10-Folder.png)
+![](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/blob/main/front-end/docs/Guia_de_ids/10-Folder.png)
 
 | Id        | Tipo   | Tela | Descrição                   |
 |-----------|--------|------|-----------------------------|
@@ -155,7 +155,7 @@ Caso vejam algum erro aqui na página ou no conteúdo, por favor me avisem que e
 
 ## T11 - Tela de Visualização do Arquivos <a name="file"></a>
 
-![](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/blob/main/front-end/Imagens/Guia_de_ids/11-File_View.png)
+![](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/blob/main/front-end/docs/Guia_de_ids/11-File_View.png)
 
 | Id       | Tipo  | Tela | Descrição                    |
 |----------|-------|------|------------------------------|
