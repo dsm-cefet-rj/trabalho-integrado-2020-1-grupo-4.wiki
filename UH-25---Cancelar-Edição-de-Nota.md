@@ -6,8 +6,8 @@ quando o mesmo clicar num botão de "setinha" no canto superior esquerdo da tela
 então a aplicação retornará à tela de "Your Archive" <br/>
 
 **Clicar no botão de "setinha"** <br>
-![](https://raw.githubusercontent.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/main/docs/Telas_Teste/Editar_Nota.PNG) <br><br>
+![](https://raw.githubusercontent.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/main/front-end/docs/Telas_Teste/Editar_Nota.PNG) <br><br>
 **Retornar à "Your Archive"** <br>
-![](https://raw.githubusercontent.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/main/docs/Telas_Teste/Tela_inicial_do_Perfil.PNG)
+![](https://raw.githubusercontent.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/main/front-end/docs/Telas_Teste/Tela_inicial_do_Perfil.PNG)
 
 
