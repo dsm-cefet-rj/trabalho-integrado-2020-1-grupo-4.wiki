@@ -7,6 +7,6 @@ então a aplicação retornará para a tela de login <br/>
 
 ### Protótipo
 **Clicar na Setinha** <br>
-![](https://raw.githubusercontent.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/main/docs/Telas_Teste/Sair_da_aplicacao.PNG) <br><br>
+![](https://raw.githubusercontent.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/main/front-end/docs/Telas_Teste/Sair_da_aplicacao.PNG) <br><br>
 **Logout - Retorna à tela inicial** <br>
-![](https://raw.githubusercontent.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/main/docs/Telas_Teste/Tela_inicial.PNG)
+![](https://raw.githubusercontent.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/main/front-end/docs/Telas_Teste/Tela_inicial.PNG)
