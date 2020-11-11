@@ -108,7 +108,7 @@ Essa página tem como objetivo documentar e definir os requisitos do projeto.
 
 **Antes de efetuar o Login**
 
-<img src="https://raw.githubusercontent.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/main/docs/Telas_Teste/Login.PNG" alt="tela">
+<img src="https://raw.githubusercontent.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/main/front-end/docs/Telas_Teste/Login.PNG" alt="tela">
 
 <hr>
 
