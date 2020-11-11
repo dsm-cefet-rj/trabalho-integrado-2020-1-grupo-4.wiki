@@ -260,85 +260,85 @@ Essa página tem como objetivo documentar e definir os requisitos do projeto.
 
 -  **Como** um usuário do sistema
 
--  **Eu gostaria de**
+-  **Eu gostaria de** poder criar uma nova nota
 
--  **para**
+-  **para** que eu possa anotar as coisas que preciso
 
 ### Teste de Aceitação
 
--  **Dado**
+-  **Dado** que um usuário esteja na tela de criar nota
 
--  **Quando**
+-  **Quando** o usuário definir um nome e um conteúdo para nota obedecendo aos critérios de faixa de tamanho de caracteres
 
--  **Então**
+-  **Então** a tela "Your Archive" será aberta, e o usuário poderá ver sua nota recém criada no espaço da lista de notas criadas
 
 ### Tela
 
-**parte1**
+**Criar nota**
 
-<img src="" alt="tela">
+<img src="https://raw.githubusercontent.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/main/front-end/docs/Telas_Teste/Tela_cria%C3%A7%C3%A3o_de_nota.PNG" alt="tela">
 
 <hr>
 
-**parte2**
+**Your Archive**
 
-<img src="" alt="tela">
+<img src="https://raw.githubusercontent.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/main/front-end/docs/Telas_Teste/Ver_lista_notas_criadas.PNG" alt="tela">
 
 ## UH08 - Cancelar a criação de uma nova nota
 
 -  **Como** um usuário do sistema
 
--  **Eu gostaria de**
+-  **Eu gostaria de** poder, na tela de criar uma nova nota, clicar em cancelar
 
--  **para**
+-  **para** desistir de escrever a nota
 
 ### Teste de Aceitação
 
--  **Dado**
+-  **Dado** que um usuário esteja com uma nota aberta, após ser clicado "new note" em "Your Archive"
 
--  **Quando**
+-  **Quando** clicar em "Cancelar"
 
--  **Então**
+-  **Então** a aplicação retorna para a tela de "Your Archive"
 
 ### Tela
 
-**parte1**
+**Clica em "Cancelar"**
 
-<img src="" alt="tela">
+<img src="https://raw.githubusercontent.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/main/front-end/docs/Telas_Teste/Tela_cria%C3%A7%C3%A3o_de_nota.PNG" alt="tela">
 
 <hr>
 
-**parte2**
+**Retorna à "Your Archive"**
 
-<img src="" alt="tela">
+<img src="https://raw.githubusercontent.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/main/front-end/docs/Telas_Teste/Tela_inicial_do_Perfil.PNG" alt="tela">
 
 ## UH09 - Editar uma nota existente
 
 -  **Como** um usuário do sistema
 
--  **Eu gostaria de**
+-  **Eu gostaria de** editar uma nota
 
--  **para**
+-  **para** que eu possa realizar alterações desejadas
 
 ### Teste de Aceitação
 
--  **Dado**
+-  **Dado** que o usuário esteja na tela de Editar nota
 
--  **Quando**
+-  **Quando** o usuário alterar o nome da nota, ou o seu conteúdo, obedecendo aos critérios de tamanho de caracteres; ou seus anexos e clicar em salvar
 
--  **Então**
+-  **Então** o usuário poderá ver sua nota editada na lista de notas existentes
 
 ### Tela
 
-**parte1**
+**Visualizar nota**
 
-<img src="" alt="tela">
+<img src="https://raw.githubusercontent.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/main/front-end/docs/Telas_Teste/Visualizar_nota.PNG" alt="tela">
 
 <hr>
 
-**parte2**
+**Editar e salvar nota**
 
-<img src="" alt="tela">
+<img src="https://raw.githubusercontent.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/main/front-end/docs/Telas_Teste/Ver_lista_notas_criadas.PNG" alt="tela">
 
 ## UH10 - Excluir uma nota
 
