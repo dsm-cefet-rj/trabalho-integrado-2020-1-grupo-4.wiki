@@ -114,7 +114,7 @@ Essa página tem como objetivo documentar e definir os requisitos do projeto.
 
 **Depois de efetuar o Login**
 
-<img src="https://raw.githubusercontent.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/main/docs/Telas_Teste/Tela_inicial_do_Perfil.PNG" alt="tela">
+<img src="https://raw.githubusercontent.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/main/front-end/docs/Telas_Teste/Tela_inicial_do_Perfil.PNG" alt="tela">
 
 ## UH02 - Visualizar formulário
 
@@ -136,13 +136,13 @@ Essa página tem como objetivo documentar e definir os requisitos do projeto.
 
 **Ao clicar num formulário existente**
 
-<img src="https://raw.githubusercontent.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/main/docs/Telas_Teste/Ver_Forms_criados.PNG" alt="tela">
+<img src="https://raw.githubusercontent.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/main/front-end/docs/Telas_Teste/Ver_Forms_criados.PNG" alt="tela">
 
 <hr>
 
 **Visualizar Formulário**
 
-<img src="https://raw.githubusercontent.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/main/docs/Telas_Teste/Visualizar_form.PNG" alt="tela">
+<img src="https://raw.githubusercontent.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/main/front-end/docs/Telas_Teste/Visualizar_form.PNG" alt="tela">
 
 ## UH03 - Visualizar pasta
 
@@ -164,13 +164,13 @@ Essa página tem como objetivo documentar e definir os requisitos do projeto.
 
 **Clicar numa pasta**
 
-<img src="https://raw.githubusercontent.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/main/docs/Telas_Teste/Visualizar_pastas_criadas.PNG" alt="tela">
+<img src="https://raw.githubusercontent.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/main/front-end/docs/Telas_Teste/Visualizar_pastas_criadas.PNG" alt="tela">
 
 <hr>
 
 **Visualizar uma pasta**
 
-<img src="https://raw.githubusercontent.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/main/docs/Telas_Teste/Arquivos_na_pasta.PNG" alt="tela">
+<img src="https://raw.githubusercontent.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/main/front-end/docs/Telas_Teste/Arquivos_na_pasta.PNG" alt="tela">
 
 ## UH04 - Visualizar arquivo
 
@@ -192,13 +192,13 @@ Essa página tem como objetivo documentar e definir os requisitos do projeto.
 
 **Clicar num arquivo**
 
-<img src="https://raw.githubusercontent.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/main/docs/Telas_Teste/Arquivos_na_pasta.PNG" alt="tela">
+<img src="https://raw.githubusercontent.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/main/front-end/docs/Telas_Teste/Arquivos_na_pasta.PNG" alt="tela">
 
 <hr>
 
 **Visualizar um arquivo**
 
-<img src="https://raw.githubusercontent.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/main/docs/Telas_Teste/Visualizar_Deletar_Arq.PNG" alt="tela">
+<img src="https://raw.githubusercontent.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/main/front-end/docs/Telas_Teste/Visualizar_Deletar_Arq.PNG" alt="tela">
 
 ## UH05 - Cadastro de usuário
 
@@ -220,13 +220,13 @@ Essa página tem como objetivo documentar e definir os requisitos do projeto.
 
 **Clicar em "Sign Up"**
 
-<img src="https://raw.githubusercontent.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/main/docs/Telas_Teste/Tela_inicial.PNG" alt="tela">
+<img src="https://raw.githubusercontent.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/main/front-end/docs/Telas_Teste/Tela_inicial.PNG" alt="tela">
 
 <hr>
 
 **Tela de Cadastro**
 
-<img src="https://raw.githubusercontent.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/main/docs/Telas_Teste/Tela_de_cadastro.PNG" alt="tela">
+<img src="https://raw.githubusercontent.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/main/front-end/docs/Telas_Teste/Tela_de_cadastro.PNG" alt="tela">
 
 ## UH06 - Opção de deslogar
 
@@ -248,13 +248,13 @@ Essa página tem como objetivo documentar e definir os requisitos do projeto.
 
 **Clicar na Setinha**
 
-<img src="https://raw.githubusercontent.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/main/docs/Telas_Teste/Sair_da_aplicacao.PNG" alt="tela">
+<img src="https://raw.githubusercontent.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/main/front-end/docs/Telas_Teste/Sair_da_aplicacao.PNG" alt="tela">
 
 <hr>
 
 **Logout - Retorna à tela inicial**
 
-<img src="https://raw.githubusercontent.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/main/docs/Telas_Teste/Tela_inicial.PNG" alt="tela">
+<img src="https://raw.githubusercontent.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/main/front-end/docs/Telas_Teste/Tela_inicial.PNG" alt="tela">
 
 ## UH07 - Criar nova nota
 
