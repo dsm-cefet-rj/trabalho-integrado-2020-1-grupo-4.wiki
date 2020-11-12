@@ -93,5 +93,5 @@ Fatores que podem atrasar ou desfavorecer o projeto:
 -  23/12 - Tópicos especiais em cada projeto (requisitos complexos ou com funcionalidades não cobertas no curso). Teste de performance, carga e estresse. Status Report 2.
 
 -  07/01 – Documentação da API Back-end, fechamento do projeto. Re-teste e ajustes finais de problemas não-funcionais. Encerramento do Projeto e Lições Aprendidas
-
+<a href="https://ibb.co/YfWy8Mm"><img src="https://i.ibb.co/1RndK51/roadmap.jpg" alt="roadmap" border="0"></a>
 ![roadmap](https://i.ibb.co/1RndK51/roadmap.jpg)
