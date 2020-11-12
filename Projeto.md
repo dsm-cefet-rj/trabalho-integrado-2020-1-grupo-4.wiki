@@ -94,4 +94,4 @@ Fatores que podem atrasar ou desfavorecer o projeto:
 
 -  07/01 – Documentação da API Back-end, fechamento do projeto. Re-teste e ajustes finais de problemas não-funcionais. Encerramento do Projeto e Lições Aprendidas
 
-<p align="center"><img src="https://ibb.co/S5VkgRW" alt="Roadmap"></p>
+<p align="center"><img src="https://i.ibb.co/rF5Bh4T/roadmap.png" alt="Roadmap"></p>
