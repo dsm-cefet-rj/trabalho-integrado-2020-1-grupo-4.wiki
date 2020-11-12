@@ -3,7 +3,8 @@
 **Especificação de Teste:** <br/>
 Dado que um usuário esteja na tela de Cadastro <br/>
 quando clicar em "Cadastrar" <br/>
-então deve ser mostrado um "alert" para mostrar ao usuário que o cadastro foi confirmado. <br/>
+então deve ser mostrado um "alert" para mostrar ao usuário que o cadastro foi confirmado. 
+ Após o usuário clicar em "ok" a tela Your Archive é exibida <br/>
 
 ### Protótipo <br/>
 **Tela de Cadastro** <br>
