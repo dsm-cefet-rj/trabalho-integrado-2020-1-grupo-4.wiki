@@ -71,15 +71,14 @@ Caso vejam algum erro aqui na página ou no conteúdo, por favor me avisem que e
 
 ![](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/blob/main/front-end/docs/Guia_de_ids/04-Tela_Principal.png)
 
-| Id        | Tipo   | Tela | Descrição                              |
-|-----------|--------|------|----------------------------------------|
-| botao_08  | Botão  | T04  | Botão de retorno                       |
-| botao_09  | Botão  | T04  | Botão de Criação de uma nova Nota      |
-| botao_10  | Botão  | T04  | Botão de Criação de um novo Formulário |
-| botao_11  | Botão  | T04  | Botão de Criação de uma nova Pasta     |
-| tabela_01 | Tabela | T04  | Tabela dos botões 09, 10, 11           |
-| tabela_02 | Tabela | T04  | Tabela com o conteúdo do Usuário (*)   |
-
+| Id        | Tipo   | Tela | Descrição                              | Dominio | Valor minimo | Valor máximo | Válido | Inválido | Obrigatorio | Não obrigatorio |
+|-----------|--------|------|----------------------------------------|---------|--------------|--------------|--------|----------|-------------|-----------------|
+| botao_08  | Botão  | T04  | Botão de retorno                       | -       | -            | -            | -      | -        | -           | -               |
+| botao_09  | Botão  | T04  | Botão de Criação de uma nova Nota      | -       | -            | -            | -      | -        | -           | -               |
+| botao_10  | Botão  | T04  | Botão de Criação de um novo Formulário | -       | -            | -            | -      | -        | -           | -               |
+| botao_11  | Botão  | T04  | Botão de Criação de uma nova Pasta     | -       | -            | -            | -      | -        | -           | -               |
+| tabela_01 | Tabela | T04  | Tabela dos botões 09, 10, 11           | -       | -            | -            | -      | -        | -           | -               |
+| tabela_02 | Tabela | T04  | Tabela com o conteúdo do Usuário (*)   | -       | -            | -            | -      | -        | -           | -               |
 
 ## T05 - Tela de Edições de Notas <a name="notasW"></a>
 
