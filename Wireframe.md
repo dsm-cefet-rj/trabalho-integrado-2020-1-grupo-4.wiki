@@ -35,10 +35,10 @@ Caso vejam algum erro aqui na página ou no conteúdo, por favor me avisem que e
 
 ![](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/blob/main/front-end/docs/Guia_de_ids/01-Tela_Inicial.png)
 
-| Id       | Tipo  | Tela | Descrição         |
-|----------|-------|------|-------------------|
-| botao_01 | Botão | T01  | Botão de Login    |
-| botao_02 | Botão | T01  | Botão de Cadastro |
+| Id       | Tipo  | Tela | Descrição         | Dominio | Valor minimo | Valor máximo | Válido | Inválido | Obrigatorio | Não obrigatorio |
+|----------|-------|------|-------------------|---------|--------------|--------------|--------|----------|-------------|-----------------|
+| botao_01 | Botão | T01  | Botão de Login    | -       | -            | -            | -      | -        | x           |                 |
+| botao_02 | Botão | T01  | Botão de Cadastro | -       | -            | -            | -      | -        | x           |                 |
 
 ## T02 - Tela de Cadastro <a name="cadastro"></a>
 
