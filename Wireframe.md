@@ -121,19 +121,13 @@ Caso vejam algum erro aqui na página ou no conteúdo, por favor me avisem que e
 
 ![](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/blob/main/front-end/docs/Guia_de_ids/08-Forms_W.png)
 
-| Id       | Tipo                | Tela | Descrição                                           |
-|----------|---------------------|------|-----------------------------------------------------|
-| botao_24 | Botão               | T08  | Botão de retorno                                    |
-| botao_25 | Botão               | T08  | Botão de seleção de tipo de Campo do Formulário     |
-| form_10  | Campo de Formulário | T08  | Nome do Formulário                                  |
-| form_11  | Campo de Formulário | T08  | Título do Campo do Formulário                       |
-| form_12  | Campo de Formulário | T08  | Texto do Campo do Formulário                        |
-| botao_26 | Botão               | T08  | Botão de seleção de tipo de Campo do Formulário     |
-| form_13  | Campo de Formulário | T08  | Título do Campo do Formulário                       |
-| form_14  | Campo de Formulário | T08  | Texto do Campo do Formulário                        |
-| botao_27 | Botão               | T08  | Botão para a criação de um novo Campo de Formulário |
-| botao_28 | Botão               | T08  | Botão para Cancelar a criação de um Formulário      |
-| botao_29 | Botão               | T08  | Botão para Salvar o Formulário                      |
+**Id**|**Tipo**|**Tela**|**Descrição**|**Dominio**|**Valor minimo**|**Valor máximo**|**Válido**|**Inválido**|**Obrigatorio**|**Não obrigatorio**
+:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:
+botao\_24|Botão|T08|Botão de retorno|-|-|-|-|-|-|-
+botao\_25|Botão|T08|Botão de seleção de tipo de Campo do Formulário|-|-|-|-| |-| 
+form\_10|Campo de Formulário|T08|Nome do Formulário|String|8 char|128 char|Conteúdo tendo qualquer caractere latin-1|Ter algum caractere não latin-1 na string|x| 
+form\_11|Campo de Formulário|T08|Título do Campo do Formulário|String|8 char|128 char|Conteúdo tendo qualquer caractere latin-1|Ter algum caractere não latin-1 na string|x| 
+form\_12|Campo de Formulário|T08|Texto do Campo do Formulário|String|0 char|500 char|Conteúdo tendo qualquer caractere unicode|Exceder o valor máximo| |x
 
 ## T09 - Tela de Leitura de Formulários <a name="formsR"></a>
 
