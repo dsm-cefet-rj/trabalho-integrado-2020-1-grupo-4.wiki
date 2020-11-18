@@ -84,40 +84,39 @@ Caso vejam algum erro aqui na página ou no conteúdo, por favor me avisem que e
 
 ![](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/blob/main/front-end/docs/Guia_de_ids/05-Nota_W.png)
 
-| Id        | Tipo                | Tela | Descrição                  |
-|-----------|---------------------|------|----------------------------|
-| botao_12  | Botão               | T05  | Botão de retorno           |
-| form_08   | Campo de Formulário | T05  | Nome da Nota               |
-| form_09   | Campo de Formulário | T05  | Conteúdo da Nota           |
-| tabela_03 | Tabela              | T05  | Lista de arquivos Anexados |
-| botao_13  | Botão               | T05  | Botão de Upload de Anexo   |
-| botao_14  | Botão               | T05  | Botão para Cancelar a Nota |
-| botao_15  | Botão               | T05  | Botão para Salvar a Nota   |
+| Id        | Tipo                | Tela | Descrição                  | Dominio | Valor minimo | Valor máximo | Válido                                    | Inválido                                  | Obrigatorio | Não obrigatorio |
+|-----------|---------------------|------|----------------------------|---------|--------------|--------------|-------------------------------------------|-------------------------------------------|-------------|-----------------|
+| botao_12  | Botão               | T05  | Botão de retorno           | -       | -            | -            | -                                         | -                                         | -           | -               |
+| form_08   | Campo de Formulário | T05  | Nome da Nota               | String  | 8 char       | 128 char     | Conteúdo tendo qualquer caractere latin-1 | Ter algum caractere não latin-1 na string | x           |                 |
+| form_09   | Campo de Formulário | T05  | Conteúdo da Nota           | String  | 0 char       | 3000 char    | Conteúdo tendo qualquer caractere unicode | Exceder o valor máximo                    |             | x               |
+| tabela_03 | Tabela              | T05  | Lista de arquivos Anexados | -       | -            | -            | -                                         | -                                         | -           | -               |
+| botao_13  | Botão               | T05  | Botão de Upload de Anexo   | -       | -            | -            | -                                         | -                                         | -           | -               |
+| botao_14  | Botão               | T05  | Botão para Cancelar a Nota | -       | -            | -            | -                                         | -                                         | -           | -               |
+| botao_15  | Botão               | T05  | Botão para Salvar a Nota   | -       | -            | -            | -                                         | -                                         | -           | -               |
 
 ## T06 - Tela de Leitura de Notas <a name="notasR"></a>
 
 ![](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/blob/main/front-end/docs/Guia_de_ids/06-Notas_R.png)
 
-| Id        | Tipo   | Tela | Descrição                |
-|-----------|--------|------|--------------------------|
-| botao_16  | Botão  | T06  | Botão de retorno         |
-| botao_17  | Botão  | T06  | Botão para edita a Nota  |
-| tabela_04 | Tabela | T06  | Tabela de anexos da nota |
+| Id        | Tipo   | Tela | Descrição                | Dominio | Valor minimo | Valor máximo | Válido | Inválido | Obrigatorio | Não obrigatorio |
+|-----------|--------|------|--------------------------|---------|--------------|--------------|--------|----------|-------------|-----------------|
+| botao_16  | Botão  | T06  | Botão de retorno         | -       | -            | -            | -      | -        | -           | -               |
+| botao_17  | Botão  | T06  | Botão para edita a Nota  | -       | -            | -            | -      | -        | -           | -               |
+| tabela_04 | Tabela | T06  | Tabela de anexos da nota | -       | -            | -            | -      | -        | -           | -               |
 
 ## T07 - Tela de Templates de Formulários <a name="formsT"></a>
 
 ![](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/blob/main/front-end/docs/Guia_de_ids/07-Forms_Templates.png)
 
-| Id       | Tipo   | Tela | Descrição                          |
-|----------|--------|------|------------------------------------|
-| botao_18 | Botão  | T07  | Botão de retorno                   |
-| botao_19 | Botão  | T07  | Botão do modelo de Formulário      |
-| botao_20 | Botão  | T07  | Botão do modelo de Formulário      |
-| botao_21 | Botão  | T07  | Botão do modelo de Formulário      |
-| botao_22 | Botão  | T07  | Botão do modelo de Formulário      |
-| botao_23 | Botão  | T07  | Botão do modelo de Formulário      |
-| table_05 | Tabela | T07  | Tabela de Templates de Formulários |
-
+| Id       | Tipo   | Tela | Descrição                          | Dominio | Valor minimo | Valor máximo | Válido | Inválido | Obrigatorio | Não obrigatorio |
+|----------|--------|------|------------------------------------|---------|--------------|--------------|--------|----------|-------------|-----------------|
+| botao_18 | Botão  | T07  | Botão de retorno                   | -       | -            | -            | -      | -        | -           | -               |
+| botao_19 | Botão  | T07  | Botão do modelo de Formulário      | -       | -            | -            | -      | -        | -           | -               |
+| botao_20 | Botão  | T07  | Botão do modelo de Formulário      | -       | -            | -            | -      | -        | -           | -               |
+| botao_21 | Botão  | T07  | Botão do modelo de Formulário      | -       | -            | -            | -      | -        | -           | -               |
+| botao_22 | Botão  | T07  | Botão do modelo de Formulário      | -       | -            | -            | -      | -        | -           | -               |
+| botao_23 | Botão  | T07  | Botão do modelo de Formulário      | -       | -            | -            | -      | -        | -           | -               |
+| table_05 | Tabela | T07  | Tabela de Templates de Formulários | -       | -            | -            | -      | -        | -           | -               |
 ## T08 - Tela de Edição de Formulários <a name="formsW"></a>
 
 ![](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/blob/main/front-end/docs/Guia_de_ids/08-Forms_W.png)
