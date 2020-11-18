@@ -44,26 +44,28 @@ Caso vejam algum erro aqui na página ou no conteúdo, por favor me avisem que e
 
 ![](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/blob/main/front-end/docs/Guia_de_ids/02-Tela_Cadastro.png)
 
-Id	Tipo	Tela	Descrição	Dominio	Valor minimo	Valor máximo	Válido	Inválido	Obrigatorio	Não obrigatorio
-botao_03	Botão	T02	Botão de retorno	-	-	-	-	-	x	
-form_01	Campo de Formulário	T02	Campo de Nome	String	3 char	50 char	Se houver 3 ou mais caracteres e 50 ou menos	-	x	
-form_02	Campo de Formulário	T02	Campo de Email	String	10 char	128 char	Expressão Regular : ^([a-zA-Z0-9_\-\.]+)@((\[[0-9]{1,3}\.[0-9]{1,3}\.[0-9]{1,3}\.)|(([a-zA-Z0-9\-]+\.)+))([a-zA-Z]{2,4}|[0-9]{1,3})$	Não contemplar as expressão regular	x	
-form_03	Campo de Formulário	T02	Campo de Confirmação de Email	String	10 char	128 char	Ser igual ao campo de Email	Ser diferente ao Campo de Email	x	
-form_04	Campo de Formulário	T02	Campo de Senha	String	8 char	128 char	Deve conter Numeros e Letras Maísculas e Minúsculas	Não pode conter caracteres especiais como "_", "@", "!", "-", "#",	x	
-form_05	Campo de Formulário	T02	Campo de Confirmação de Senha	String	8 char	128 char	Ser igual ao campo da senha	Ser diferente do Campo da Senha	x	
-botao_04	Botão	T02	Botão de Confirmação de Cadastro	-	-	-	-	-	-	-
-botao_05	Botão	T02	Botão para fechar o modal de Confirmação de Cadastro 	-	-	-	-	-	x	
+| Id       | Tipo                | Tela | Descrição                                             | Dominio | Valor minimo | Valor máximo | Válido                                                                                                                               | Inválido                                                           | Obrigatorio | Não obrigatorio |
+|----------|---------------------|------|-------------------------------------------------------|---------|--------------|--------------|--------------------------------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------|-------------|-----------------|
+| botao_03 | Botão               | T02  | Botão de retorno                                      | -       | -            | -            | -                                                                                                                                    | -                                                                  | x           |                 |
+| form_01  | Campo de Formulário | T02  | Campo de Nome                                         | String  | 3 char       | 50 char      | Se houver 3 ou mais caracteres e 50 ou menos                                                                                         | -                                                                  | x           |                 |
+| form_02  | Campo de Formulário | T02  | Campo de Email                                        | String  | 10 char      | 128 char     | Expressão Regular : ^([a-zA-Z0-9_\-\.]+)@((\[[0-9]{1,3}\.[0-9]{1,3}\.[0-9]{1,3}\.)|(([a-zA-Z0-9\-]+\.)+))([a-zA-Z]{2,4}|[0-9]{1,3})$ | Não contemplar as expressão regular                                | x           |                 |
+| form_03  | Campo de Formulário | T02  | Campo de Confirmação de Email                         | String  | 10 char      | 128 char     | Ser igual ao campo de Email                                                                                                          | Ser diferente ao Campo de Email                                    | x           |                 |
+| form_04  | Campo de Formulário | T02  | Campo de Senha                                        | String  | 8 char       | 128 char     | Deve conter Numeros e Letras Maísculas e Minúsculas                                                                                  | Não pode conter caracteres especiais como "_", "@", "!", "-", "#", | x           |                 |
+| form_05  | Campo de Formulário | T02  | Campo de Confirmação de Senha                         | String  | 8 char       | 128 char     | Ser igual ao campo da senha                                                                                                          | Ser diferente do Campo da Senha                                    | x           |                 |
+| botao_04 | Botão               | T02  | Botão de Confirmação de Cadastro                      | -       | -            | -            | -                                                                                                                                    | -                                                                  | -           | -               |
+| botao_05 | Botão               | T02  | Botão para fechar o modal de Confirmação de Cadastro  | -       | -            | -            | -                                                                                                                                    | -                                                                  | x           |                 |
 
 
 ## T03 - Tela de Login <a name="login"></a>
 
 ![](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/blob/main/front-end/docs/Guia_de_ids/03-Tela_Login.png)
 
-| Id       | Tipo                | Tela | Descrição        |
-|----------|---------------------|------|------------------|
-| botao_06 | Botão               | T03  | Botão de retorno |
-| form_06  | Campo de Formulário | T03  | Campo de Email   |
-| form_07  | Campo de Formulário | T03  | Campo de Senha   |
+| Id       | Tipo                | Tela | Descrição                                     | Dominio | Valor minimo | Valor máximo | Válido                                                         | Inválido                                             | Obrigatorio | Não obrigatorio |
+|----------|---------------------|------|-----------------------------------------------|---------|--------------|--------------|----------------------------------------------------------------|------------------------------------------------------|-------------|-----------------|
+| botao_06 | Botão               | T03  | Botão de retorno                              | -       | -            | -            | -                                                              | -                                                    | -           | -               |
+| form_06  | Campo de Formulário | T03  | Campo de Email                                | String  | 10 char      | 128 char     | Ser um Email válido cadastrado no sistema                      | Não ser um email cadastrado no sistema               | x           |                 |
+| form_07  | Campo de Formulário | T03  | Campo de Senha                                | String  | 10 char      | 128 char     | Ser a senha de acesso pro Email de login cadastrada no sistema | Não ser a senha do Email informado no campo de Email | x           |                 |
+| botao_07 | Botão               | T03  | Botão de Confirmação para entrar na aplicação | -       | -            | -            | -                                                              | -                                                    | -           | -               |
 
 ## T04 - Tela Principal <a name="principal"></a>
 
