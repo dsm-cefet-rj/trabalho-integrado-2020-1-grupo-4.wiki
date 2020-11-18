@@ -8,3 +8,4 @@ O Sketch é um aplicativo web simples e leve idealizado para ajudar o usuário o
 2. [Projeto](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/wiki/Projeto)
 3. [Business Case](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/wiki/Business-Case)
 4. [Wireframe](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/wiki/Wireframe)
+5. [Matriz Perfil x Funcionalidade](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/wiki/Matriz-Perfil-x-Funcionalidade)
