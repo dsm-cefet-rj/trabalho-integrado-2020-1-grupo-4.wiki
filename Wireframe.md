@@ -133,28 +133,27 @@ form\_12|Campo de Formulário|T08|Texto do Campo do Formulário|String|0 char|50
 
 ![](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/blob/main/front-end/docs/Guia_de_ids/09-Forms_R.png)
 
-| Id       | Tipo  | Tela | Descrição                      |
-|----------|-------|------|--------------------------------|
-| botao_30 | Botão | T09  | Botão para retorno             |
-| botao_31 | Botão | T09  | Botão para editar o Formulário |
+**Id**|**Tipo**|**Tela**|**Descrição**|**Dominio**|**Valor minimo**|**Valor máximo**|**Válido**|**Inválido**|**Obrigatorio**|**Não obrigatorio**
+:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:
+botao\_30|Botão|T09|Botão para retorno|-|-|-|-|-|-|-
+botao\_31|Botão|T09|Botão para editar o Formulário|-|-|-|-|-|-|-
 
 ## T10 - Tela do Conteúdo de uma Pasta <a name="folder"></a>
 
 ![](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/blob/main/front-end/docs/Guia_de_ids/10-Folder.png)
 
-| Id        | Tipo   | Tela | Descrição                   |
-|-----------|--------|------|-----------------------------|
-| botao_32  | Botão  | T10  | Botão para o retorno        |
-| tabela_06 | Tabela | T10  | Tabela de Arquivos da pasta |
-| botao_33  | Botão  | T10  | Botão de Upload             |
+**Id**|**Tipo**|**Tela**|**Descrição**|**Dominio**|**Valor minimo**|**Valor máximo**|**Válido**|**Inválido**|**Obrigatorio**|**Não obrigatorio**
+:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:
+botao\_32|Botão|T10|Botão para o retorno|-|-|-|-|-|-|-
+tabela\_06|Tabela|T10|Tabela de Arquivos da pasta|-|-|-|-|-|-|-
+botao\_33|Botão|T10|Botão de Upload|-|-|-|-|-|-|-
 
 ## T11 - Tela de Visualização do Arquivos <a name="file"></a>
 
 ![](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/blob/main/front-end/docs/Guia_de_ids/11-File_View.png)
 
-| Id       | Tipo  | Tela | Descrição                    |
-|----------|-------|------|------------------------------|
-| botao_34 | Botão | T11  | Botão de retorno             |
-| botao_35 | Botão | T11  | Botão para Deletar o Arquivo |
-
+**Id**|**Tipo**|**Tela**|**Descrição**|**Dominio**|**Valor minimo**|**Valor máximo**|**Válido**|**Inválido**|**Obrigatorio**|**Não obrigatorio**
+:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:
+botao\_34|Botão|T11|Botão de retorno|-|-|-|-|-|-|-
+botao\_35|Botão|T11|Botão para Deletar o Arquivo|-|-|-|-|-|-|-
 
