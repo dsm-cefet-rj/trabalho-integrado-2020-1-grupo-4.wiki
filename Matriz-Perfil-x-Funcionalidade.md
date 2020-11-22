@@ -1,10 +1,10 @@
 | **FUNCIONALIDADE / PERFIL**  |**USUÁRIO**| **ADMINISTRADOR**  |
 |------------------------------|:---------:|:------------------:|
 | Criar nova conta             | x         |                    |
-| Entrar na conta              | x         |   X                |
-| Fazer logout da conta        | x         |     X              |
-| Recuperar Senha              | x         |      X             |
-| Criar nova senha             | x         |     X              |
+| Entrar na conta              | x         |   x                |
+| Fazer logout da conta        | x         |     x              |
+| Recuperar Senha              | x         |      x             |
+| Criar nova senha             | x         |     x              |
 | Criar nova nota              | x         |                    |
 | Salvar nota                  | X         |                    |
 | Visualizar nota              | x         |                    |
