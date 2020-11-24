@@ -1,4 +1,4 @@
-| **FUNCIONALIDADE / PERFIL**  |**USUÁRIO**| **NOTA         **  |
+| **FUNCIONALIDADE / PERFIL**  |**USUÁRIO**| **NOTA**  |
 |------------------------------|:---------:|:------------------:|
 | Criar nova conta             | x         |                    |
 | Entrar na conta              | x         |   x                |
