@@ -1,3 +1,9 @@
+# TODO
+
+botao_03 e botao_06 da T03 e T02 sao o mesmo botao.
+
+botao 08, 12, 16, 18, 24, 30, 32, 34  tambem serao o msm botão
+ 
 # Sumário
 - [Sumário](#sumário)
 - [Telas](#telas)
