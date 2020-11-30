@@ -10,7 +10,7 @@ O Sketch é um aplicativo web simples e leve idealizado para ajudar o usuário o
 - [Wireframe](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/wiki/Wireframe)
 - [Matriz Perfil x Funcionalidade](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/wiki/Matriz-Perfil-x-Funcionalidade)
 - [Matriz CRUD](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/wiki/Matriz-CRUD)
-- Burndownchart
+- Burndown chart
   - [Sprint 2](https://teams.microsoft.com/l/file/25E2B21C-96E2-43E7-8788-F53DE6C66BEB?tenantId=8eeca404-a47d-4555-a2d4-0f3619041c9c&fileType=xlsx&objectUrl=https%3A%2F%2Fcefetrjbr.sharepoint.com%2Fsites%2FTI-Grupo4%2FDocumentos%20Compartilhados%2FGeneral%2FSprint%202%2FBurndown.xlsx&baseUrl=https%3A%2F%2Fcefetrjbr.sharepoint.com%2Fsites%2FTI-Grupo4&serviceName=teams&threadId=19:d257eeb86deb41afb6374be0eeecc68a@thread.tacv2&groupId=cb12fc2b-d5f8-48ac-b693-ec3e41462e7b)
 - Relatório de Esforço
   - [Sprint 2](https://teams.microsoft.com/l/file/C57AF3F3-ADB1-49C0-ADDE-9408C449AB2D?tenantId=8eeca404-a47d-4555-a2d4-0f3619041c9c&fileType=xlsx&objectUrl=https%3A%2F%2Fcefetrjbr.sharepoint.com%2Fsites%2FTI-Grupo4%2FDocumentos%20Compartilhados%2FGeneral%2FSprint%202%2FEsforco.xlsx&baseUrl=https%3A%2F%2Fcefetrjbr.sharepoint.com%2Fsites%2FTI-Grupo4&serviceName=teams&threadId=19:d257eeb86deb41afb6374be0eeecc68a@thread.tacv2&groupId=cb12fc2b-d5f8-48ac-b693-ec3e41462e7b)
