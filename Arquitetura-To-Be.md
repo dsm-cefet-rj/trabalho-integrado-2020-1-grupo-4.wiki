@@ -37,6 +37,11 @@ Para acessar a imagem com mais detalhes, use o [Link](https://github.com/dsm-cef
 
 Nesse diagrama está representado o fluxo onde um usuário já logado upa uma imagem. Após ser direcionado da Tela Principal para a Tela de Conteúdo de uma Pasta, a interface de Arquivos do Sistemas é exibida, onde o cliente poderá selecionar um arquivo para ser upado. O arquivo selecionado é enviado para uma atualização no Banco de Dados e em seguida o cliente recebe uma confirmação.
 
+# Diagramas de Comunicação To-Be
+
+Os diagramas abaixo foram desenvolvidos utilizando casos de uso considerados como prioridade, de acordo com o documento do Product Owner.
+
+
 # Diagrama de Comunicação To-Be - Caso: Usuário acessar o conteúdo de uma pasta
 
 
@@ -44,7 +49,7 @@ Nesse diagrama está representado o fluxo onde um usuário já logado upa uma im
 
 Para acessar a imagem com mais detalhes, use o [Link](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/blob/main/docs/ToBe-Pasta.png?raw=true)
 
-Na arquitetura ToBe escolhemos o caso de uso visualizar pasta para descrever, pois está entre as prioridades levantadas pelo Product Owner. Na arquitetura desse caso de uso, descrevemos duas telas, uma sendo a tela principal, e a outra sendo a tela de visualização de pasta, a justificativa é a maximização da coesão , ou seja deixar cada tela com um conjunto não muito grande de responsabilidades, por ser um caso de uso pouco complexo temos apenas duas telas, então o acoplamento não fica muito forte
+Esse diagrama de comunicação apresenta o fluxo do cliente considerando como pré-requisito que ele está logado com sucesso no sistema. A partir da Tela Principal ele está apto a acessar o conteúdo de uma pasta.
 
 # Diagrama de Comunicação To-Be - Caso: Usuário editar um formulário 
 
