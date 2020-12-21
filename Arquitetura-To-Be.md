@@ -30,17 +30,16 @@ Esse diagrama apresenta as pastas e componentes mais importantes do sistema, poi
 | Pasta back-end/src/config | Pasta que guarda algumas configurações do back-end, como o banco de dados e a porta.  Também faz parte da camada de Controle |
 | Componentes index | Responsáveis por direcionar a navegação nas pastas|
 
+# Diagramas de Comunicação To-Be
+
+Os diagramas abaixo foram desenvolvidos utilizando casos de uso considerados como prioridade, de acordo com o documento do Product Owner.
+
 # Diagrama de Comunicação do Upload de Arquivos
 ![Diagrama de Comunicação do Upload de Arquivos](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/blob/main/docs/ToBe%20ArquivosUpload.png)
 
 Para acessar a imagem com mais detalhes, use o [Link](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/blob/main/docs/ToBe%20ArquivosUpload.png?raw=true)
 
 Nesse diagrama está representado o fluxo onde um usuário já logado upa uma imagem. Após ser direcionado da Tela Principal para a Tela de Conteúdo de uma Pasta, a interface de Arquivos do Sistemas é exibida, onde o cliente poderá selecionar um arquivo para ser upado. O arquivo selecionado é enviado para uma atualização no Banco de Dados e em seguida o cliente recebe uma confirmação.
-
-# Diagramas de Comunicação To-Be
-
-Os diagramas abaixo foram desenvolvidos utilizando casos de uso considerados como prioridade, de acordo com o documento do Product Owner.
-
 
 # Diagrama de Comunicação To-Be - Caso: Usuário acessar o conteúdo de uma pasta
 
