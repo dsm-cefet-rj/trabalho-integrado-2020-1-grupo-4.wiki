@@ -45,7 +45,7 @@ Nesse projeto, a Camada de Vista possui duas pastas principais: containers e com
 | Componentes index | Responsáveis por direcionar a navegação nas pastas. |
 
 
-# Diagrama de Comunicação do fluxo Login e Cadastro
+# Diagrama de Comunicação - Casos: Login e Cadastro
 
 ![Diagrama de Comunicação Login e Cadastro](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/blob/main/docs/AsIsLoginFinal.png?raw=true)
 
