@@ -1,6 +1,6 @@
 No Diagrama de Pacotes para a Arquitetura To Be, adicionamos as possíveis pastas responsáveis pelas funções do sistema que não foram implementadas. São elas: Notes, Folders e Form. Essas funcionalidades representam as telas: T05 - Tela de Edições de Notas, T06 - Tela de Leitura de Notas, T08 - Tela de edição de formulários, T09 - Tela de leitura de formulários, T10 - Tela do conteúdo de uma pasta e T11 - Tela de Visualização dos arquivos. O Diagrama de Pacotes e o Diagrama de Comunicação a seguir, e suas descrições, mostram nossas recomendações para essa arquitetura.
 
-# Diagrama de Pacotes do sistema
+# Diagrama de Pacotes do Sistema
 
 ![Diagrama de Pacotes do sistema](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/blob/main/docs/Tobe%20Diagrama%20de%20pacotes.png?raw=true)
 
