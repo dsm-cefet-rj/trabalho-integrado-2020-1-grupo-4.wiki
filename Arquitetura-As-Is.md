@@ -15,3 +15,8 @@ Esse diagrama apresenta uma visão de alto nível das pastas do projeto, possibi
 | Pasta back-end/src/routes | Pasta que armazena as pastas e componentes que compõem a camada de Controle |
 | Pasta back-end/src/config | Pasta que guarda algumas configurações do back-end, como o banco de dados e a porta. Também faz parte da camada de Controle |
 | Componentes index | Responsáveis por direcionar a navegação nas pastas |
+
+
+# Diagrama de Comunicação do fluxo Login e Cadastro
+![Diagrama de Comunicação Login e Cadastro](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/blob/main/docs/AsIs%20Login.png)
+Esse diagrama apresenta o fluxo do cliente no começo da interação com a aplicação onde é exigido que ele efetue um login com uma conta já existente ou cadastre uma nova. Quando ele cadastra uma nova conta ela é enviada para o Banco de Dados. Quando ele efetua o login, as informações inseridas são validadas com as contidas no banco de dados e em seguida ele é direcionado para Tela Inicial caso o login essteja correto.
