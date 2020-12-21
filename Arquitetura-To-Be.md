@@ -34,7 +34,7 @@ Esse diagrama apresenta as pastas e componentes mais importantes do sistema, poi
 
 Os diagramas abaixo foram desenvolvidos utilizando casos de uso considerados como prioridade, de acordo com o documento do Product Owner.
 
-# Diagrama de Comunicação do Upload de Arquivos
+# Diagrama de Comunicação To-Be - Caso: Upload de Arquivos
 ![Diagrama de Comunicação do Upload de Arquivos](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/blob/main/docs/ToBe%20ArquivosUpload.png)
 
 Para acessar a imagem com mais detalhes, use o [Link](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/blob/main/docs/ToBe%20ArquivosUpload.png?raw=true)
