@@ -20,13 +20,14 @@ Esse diagrama apresenta uma visão de alto nível das pastas do projeto, possibi
 # Diagrama de Pacotes As-Is do Sistema
 
 ![Diagrama de Pacote AsIs do Sistema](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/blob/main/docs/AsIs%20Diagrama%20de%20pacotes.png)
+Para acessar a imagem com mais detalhes, use o esse [Link](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/blob/main/docs/AsIs%20Diagrama%20de%20pacotes.png?raw=true)
 
 Esse diagrama apresenta uma visão detalhada das pastas e componentes mais importantes do sistema, ou seja, as funcionalidades implementadas até o momento. 
 Como dito anteriormente, identificamos que esse projeto utiliza o padrão MVC. O padrão MVC separa a aplicação em 3 camadas: camada de interação do usuário(view), a camada de manipulação dos dados (model) e camada de controle (controller). Nesse projeto, a Camada de Vista possui duas pastas principais: containers e components. A pasta containers é composta pelos elementos: Dashboard, NotFound e Home, que por sua vez possui Login, Signup, ResetPassword e Welcome. Em conjunto, esses elementos representam as telas: T01 - Tela Inicial, T02 - Tela de Cadastro e  T03 - Tela de Login. A Camada de Modelos e a Camada de Controle estão representadas no back-end do projeto. 
 
 | Elemento | Descrição  |
 |----------|-------|
-| Componente App || Componente que inicia a aplicação, chamando o routes no back-end. |
+| Componente App | Componente que inicia a aplicação, chamando o routes no back-end. |
 | Componente routes | Redireciona o usuário para a página inicial da aplicação (Home), ou para a página principal (Dashboard), dependendo se o usuário já está autenticado ou não. | 
 | Pasta front-end/src/containers/Home | Pasta onde estão as funcionalidades “Login”, “Reset Password”, “Signup” e “Welcome”  do projeto. |
 | Componente Home | Componente que representa a página inicial e direciona o usuário para as páginas seguintes. |
