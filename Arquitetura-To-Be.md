@@ -1,4 +1,7 @@
-Esta página apresenta a arquitetura que recomendamos ser seguida no protejo daqui para frente. Os diagramas a seguir, e suas descrições, mostram nossas recomendações para a arquitetura To-Be, assim como exemplos da execução de algumas histórias de usuário:
+No Diagrama de Pacotes para a Arquitetura To Be, adicionamos as possíveis pastas responsáveis pelas funções do sistema que não foram implementadas. São elas: Notes, Folders e Form. Essas funcionalidades representam as telas: T05 - Tela de Edições de Notas, T06 - Tela de Leitura de Notas, T08 - Tela de edição de formulários, T09 - Tela de leitura de formulários, T10 - Tela do conteúdo de uma pasta e T11 - Tela de Visualização dos arquivos.
+
+
+O Diagrama de Pacotes e o Diagram de Comunicação abaixo, e suas descrições, mostram nossas recomendações para essa arquitetura.
 
 # Diagrama de Pacotes do sistema
 
