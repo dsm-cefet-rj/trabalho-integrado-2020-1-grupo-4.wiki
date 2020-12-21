@@ -1,12 +1,10 @@
-No Diagrama de Pacotes para a Arquitetura To Be, adicionamos as possíveis pastas responsáveis pelas funções do sistema que não foram implementadas. São elas: Notes, Folders e Form. Essas funcionalidades representam as telas: T05 - Tela de Edições de Notas, T06 - Tela de Leitura de Notas, T08 - Tela de edição de formulários, T09 - Tela de leitura de formulários, T10 - Tela do conteúdo de uma pasta e T11 - Tela de Visualização dos arquivos.
-
-
-O Diagrama de Pacotes e o Diagram de Comunicação abaixo, e suas descrições, mostram nossas recomendações para essa arquitetura.
+No Diagrama de Pacotes para a Arquitetura To Be, adicionamos as possíveis pastas responsáveis pelas funções do sistema que não foram implementadas. São elas: Notes, Folders e Form. Essas funcionalidades representam as telas: T05 - Tela de Edições de Notas, T06 - Tela de Leitura de Notas, T08 - Tela de edição de formulários, T09 - Tela de leitura de formulários, T10 - Tela do conteúdo de uma pasta e T11 - Tela de Visualização dos arquivos. O Diagrama de Pacotes e o Diagram de Comunicação a seguir, e suas descrições, mostram nossas recomendações para essa arquitetura.
 
 # Diagrama de Pacotes do sistema
 
 ![Diagrama de Pacotes do sistema](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/blob/main/docs/Tobe%20Diagrama%20de%20pacotes.png?raw=true)
- (para acessar a imagem em detalhes, use o link: https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/blob/main/docs/Tobe%20Diagrama%20de%20pacotes.png?raw=true)
+
+Para acessar a imagem com mais detalhes, use o link: https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/blob/main/docs/Tobe%20Diagrama%20de%20pacotes.png?raw=true)
 
 Esse diagrama apresenta as pastas e componentes mais importantes do sistema, pois eles compõem as funcionalidades implementadas até o momento e as que ainda serão implementadas. Optamos por manter o estilo MVC por três motivos: ser relativamente simples de se implementar, ser um estilo bem conhecido e ser o estilo usado atualmente, o que evita refatoração. A descrição dos elementos do diagrama está na tabela a seguir:
 
