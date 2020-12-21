@@ -3,7 +3,7 @@ Esta página apresenta a arquitetura que recomendamos ser seguida no protejo daq
 # Diagrama de Pacotes do sistema
 
 ![Diagrama de Pacotes do sistema](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/blob/main/docs/Tobe%20Diagrama%20de%20pacotes.png?raw=true)
-
+ (para acessar a imagem em detalhes, use o link: https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/blob/main/docs/Tobe%20Diagrama%20de%20pacotes.png?raw=true)
 
 Esse diagrama apresenta as pastas e componentes mais importantes do sistema, pois eles compõem as funcionalidades implementadas até o momento e as que ainda serão implementadas. Optamos por manter o estilo MVC por três motivos: ser relativamente simples de se implementar, ser um estilo bem conhecido e ser o estilo usado atualmente, o que evita refatoração. A descrição dos elementos do diagrama está na tabela a seguir:
 
