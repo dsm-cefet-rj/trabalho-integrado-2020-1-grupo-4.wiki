@@ -8,6 +8,7 @@ Para acessar a imagem com mais detalhes, use o esse [Link](https://github.com/ds
 
 Esse diagrama apresenta uma visão de alto nível das pastas do projeto, possibilitando uma visão geral do sistema. Através dele, é possível constatar que o estilo arquitetural utilizado é em Camadas, utilizando o padrão MVC. A pasta “Front-End” configura a Camada de Vista e a pasta “Back-End” configura as Camadas de Controle e de Modelo. A descrição dos elementos representados no diagrama está na tabela a seguir:
 
+
 | Elemento | Descrição  |
 |----------|-------|
 |Pasta front-end/src | Pasta que armazena as pastas e componentes que compõem a Camada de Vista |
