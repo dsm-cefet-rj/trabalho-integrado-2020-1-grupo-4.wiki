@@ -20,9 +20,9 @@ Esse diagrama apresenta uma visão de alto nível das pastas do projeto, possibi
 
 # Diagrama de Pacotes As-Is do Sistema
 
-![Diagrama de Pacote AsIs do Sistema](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/blob/main/docs/AsIs%20Diagrama%20de%20pacotes.png)
+![Diagrama de Pacote AsIs do Sistema](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/blob/main/docs/AsIs%20-%20Diagrama%20de%20Pacotes%20Sprint%202.png)
 
-Para acessar a imagem com mais detalhes, use o esse [Link](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/blob/main/docs/AsIs%20Diagrama%20de%20pacotes.png?raw=true)
+Para acessar a imagem com mais detalhes, use o esse [Link](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/blob/main/docs/AsIs%20-%20Diagrama%20de%20Pacotes%20Sprint%202.png?raw=true)
 
 Esse diagrama apresenta uma visão detalhada das pastas e componentes mais importantes do sistema, ou seja, as funcionalidades implementadas até o momento. 
 Como dito anteriormente, identificamos que esse projeto utiliza o padrão MVC. O padrão MVC separa a aplicação em 3 camadas: camada de interação do usuário(view), a camada de manipulação dos dados (model) e camada de controle (controller). 
