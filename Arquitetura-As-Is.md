@@ -1,33 +1,43 @@
-Esta página apresenta a arquitetura do projeto até agora. Os diagramas a seguir, e suas descrições, mostram nossa análise da arquitetura As-Is, assim como um exemplo da execução de uma história de usuário:
+Esta página apresenta a Arquitetura As Is do projeto após o feedback do sprint passado. Nos diagramas atuais foram corrigidos os problemas de notação e estão mais detalhados que os anteriores, visando refletir de maneira mais fiel como os componentes da aplicação estavam apresentados até aquele momento.
 
-# Diagrama de Pacotes Visão Geral do Sistema
-
-![Diagrama de Pacotes de Visão geral](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/blob/main/docs/Visao%20Geral%20Diagrama%20de%20pacotes.png?raw=true)
-
-Para acessar a imagem com mais detalhes, use o esse [Link](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/blob/main/docs/Visao%20Geral%20Diagrama%20de%20pacotes.png?raw=true)
-
-Esse diagrama apresenta uma visão de alto nível das pastas do projeto, possibilitando uma visão geral do sistema. Através dele, é possível constatar que o estilo arquitetural utilizado é em Camadas, utilizando o padrão MVC. A pasta “Front-End” configura a Camada de Vista e a pasta “Back-End” configura as Camadas de Controle e de Modelo. A descrição dos elementos representados no diagrama está na tabela a seguir:
+Através do diagrama de componentes, foi possível constatar que o estilo arquitetural utilizado é em Camadas, próximo ao padrão MVC. A pasta “Front-End” representa a Camada de Vista e a pasta “Back-End” representa as Camadas de Controle e de Modelo. A descrição dos elementos representados no diagrama está na tabela a seguir:
 
 
 | Elemento | Descrição  |
 |----------|-------|
-|Pasta front-end/src | Pasta que armazena as pastas e componentes que compõem a Camada de Vista |
-| Pasta back-end/src/models | Pasta que armazena as pastas e componentes que compõem a Camada de Modelo |
-| Pasta back-end/src/routes | Pasta que armazena as pastas e componentes que compõem a camada de Controle |
-| Pasta back-end/src/config | Pasta que guarda algumas configurações do back-end, como o banco de dados e a porta. Também faz parte da camada de Controle |
+| front-end/src | Pasta que armazena as pastas e componentes que compõem a Camada de Vista |
+| back-end/src/models | Pasta que armazena as pastas e componentes que compõem a Camada de Modelo |
+| back-end/src/routes | Pasta que armazena as pastas e componentes que compõem a camada de Controle |
+| back-end/src/config | Pasta que guarda algumas configurações do back-end, como o banco de dados e a porta. Também faz parte da camada de Controle |
 | Componentes index | Responsáveis por direcionar a navegação nas pastas |
 
 
-# Diagrama de Pacotes As-Is do Sistema
+# Diagrama de Componentes As-Is do Sistema
 
-![Diagrama de Pacote AsIs do Sistema](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/blob/main/docs/AsIs%20-%20Diagrama%20de%20Pacotes%20Sprint%202.png)
+![Diagrama de Componentes As-Is do Sistema](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/blob/main/docs/Diagramas%20de%20Componentes%20AsIs.png)
 
-Para acessar a imagem com mais detalhes, use o esse [Link](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/blob/main/docs/AsIs%20-%20Diagrama%20de%20Pacotes%20Sprint%202.png?raw=true)
+Para acessar a imagem com mais detalhes, use o esse [Link](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/blob/main/docs/Diagramas%20de%20Componentes%20AsIs.png?raw=true)
 
-Esse diagrama apresenta uma visão detalhada das pastas e componentes mais importantes do sistema, ou seja, as funcionalidades implementadas até o momento. 
-Como dito anteriormente, identificamos que esse projeto utiliza o padrão MVC. O padrão MVC separa a aplicação em 3 camadas: camada de interação do usuário(view), a camada de manipulação dos dados (model) e camada de controle (controller). 
+Esse diagrama apresenta uma visão detalhada das pastas e componentes mais importantes do sistema que haviam sido implementados até o momento. Como dito anteriormente, identificamos que esse projeto utiliza o padrão MVC. O padrão MVC separa a aplicação em 3 camadas: camada de interação do usuário (View), a camada de manipulação dos dados (Model) e camada de controle (Controller).
 
-Nesse projeto, a Camada de Vista possui duas pastas principais: containers e components. A pasta containers é composta pelos elementos: Dashboard, NotFound e Home, que por sua vez possui Login, Signup, ResetPassword e Welcome. Em conjunto, esses elementos representam as telas: T01 - Tela Inicial, T02 - Tela de Cadastro e  T03 - Tela de Login. A Camada de Modelos e a Camada de Controle estão representadas no back-end do projeto. 
+No front-end, que representa a Camada de Vista, há duas pastas principais: containers e components. A pasta containers é composta pelas subpastas: 
+* Dashboard;
+* NotFound; 
+* Home, que por sua vez é subdividida em: Login, Signup, ResetPassword e Welcome. 
+
+A pasta components é composta pelas subpastas:
+* AppliedRoute;
+* AuthenticatedRoute;
+* GoBackButton;
+* LoaderButton;
+* LogOutButton;
+* UnauthenticatedRoute.
+
+Além disso, no src do front-end temos o ponto inicial da aplicação (index.js), o código do componente App (App.js) e o routes.js.
+Em conjunto, esses elementos buscam representar as telas: T01 - Tela Inicial, T02 - Tela de Cadastro e T03 - Tela de Login. 
+
+No src do back-end, há três pastas principais: models, que representa a Camada de Modelo e as pastas config e routes, que representam a Camada de Controle.
+
 
 | Elemento | Descrição  |
 |----------|-------|
