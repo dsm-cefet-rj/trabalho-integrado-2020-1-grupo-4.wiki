@@ -1,6 +1,6 @@
 Esta página apresenta a Arquitetura As Is do projeto após o feedback do sprint passado. Nos diagramas atuais foram corrigidos os problemas de notação e estão mais detalhados que os anteriores, visando refletir de maneira mais fiel como os componentes da aplicação estavam apresentados até aquele momento.
 
-Através do diagrama de componentes, foi possível constatar que o estilo arquitetural utilizado é em Camadas, próximo ao padrão MVC. A pasta “Front-End” representa a Camada de Vista e a pasta “Back-End” representa as Camadas de Controle e de Modelo. 
+Através do diagrama de componentes é possível ver que o estilo arquitetural utilizado é em Camadas, próximo ao padrão MVC. A pasta “Front-End” representa a Camada de Vista e a pasta “Back-End” representa as Camadas de Controle e de Modelo. 
 
 # Diagrama de Componentes As-Is do Sistema
 
@@ -24,7 +24,6 @@ A pasta components é composta pelas subpastas:
 * UnauthenticatedRoute.
 
 Além disso, no src do front-end temos o ponto inicial da aplicação (index.js), o código do componente App (App.js) e o routes.js.
-Em conjunto, esses elementos buscam representar as telas: T01 - Tela Inicial, T02 - Tela de Cadastro e T03 - Tela de Login. 
 
 No src do back-end, há três pastas principais: models, que representa a Camada de Modelo e as pastas config e routes, que representam a Camada de Controle.
 
@@ -36,8 +35,8 @@ A descrição dos elementos representados no diagrama está na tabela a seguir:
 | App.js | Componente que inicia a aplicação, chamando o routes no back-end. |
 | routes.js | Redireciona o usuário para a página inicial da aplicação (Home), ou para a página principal (Dashboard), dependendo se o usuário já está autenticado ou não. | 
 | Componentes index.js | Responsáveis por direcionar a navegação nas pastas. |
-| front-end/src/containers/NotFound | Pasta que armazena o componente NotFound, que é exibido caso a página não tenha sido encontrada.|
-| front-end/src/containers/Dashboard | Pasta que armazena o componente Dashboard, que exibe a tela principal.|
+| front-end/src/containers/NotFound | Pasta que armazena a página de erro da aplicação, chamada quando se tenta acessar alguma página que não existe.|
+| front-end/src/containers/Dashboard | Pasta que armazena a página principal da aplicação, onde o usuário pode visualizar suas notas, pastas e formulários. |
 | front-end/src/containers/Home | Pasta onde estão as funcionalidades “Login”, “Reset Password”, “Signup” e “Welcome”  do projeto. |
 | Home.jsx | Componente que representa a página inicial e direciona o usuário para as páginas seguintes. |
 | front-end/src/containers/Home/Pages/Welcome | Pasta que armazena o componente Welcome, que complementa o Home, apresentando o nome do sistema e sua descrição. |
