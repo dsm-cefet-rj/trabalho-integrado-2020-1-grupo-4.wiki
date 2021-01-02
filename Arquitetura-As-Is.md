@@ -1,16 +1,6 @@
 Esta página apresenta a Arquitetura As Is do projeto após o feedback do sprint passado. Nos diagramas atuais foram corrigidos os problemas de notação e estão mais detalhados que os anteriores, visando refletir de maneira mais fiel como os componentes da aplicação estavam apresentados até aquele momento.
 
-Através do diagrama de componentes, foi possível constatar que o estilo arquitetural utilizado é em Camadas, próximo ao padrão MVC. A pasta “Front-End” representa a Camada de Vista e a pasta “Back-End” representa as Camadas de Controle e de Modelo. A descrição dos elementos representados no diagrama está na tabela a seguir:
-
-
-| Elemento | Descrição  |
-|----------|-------|
-| front-end/src | Pasta que armazena as pastas e componentes que compõem a Camada de Vista |
-| back-end/src/models | Pasta que armazena as pastas e componentes que compõem a Camada de Modelo |
-| back-end/src/routes | Pasta que armazena as pastas e componentes que compõem a camada de Controle |
-| back-end/src/config | Pasta que guarda algumas configurações do back-end, como o banco de dados e a porta. Também faz parte da camada de Controle |
-| Componentes index | Responsáveis por direcionar a navegação nas pastas |
-
+Através do diagrama de componentes, foi possível constatar que o estilo arquitetural utilizado é em Camadas, próximo ao padrão MVC. A pasta “Front-End” representa a Camada de Vista e a pasta “Back-End” representa as Camadas de Controle e de Modelo. 
 
 # Diagrama de Componentes As-Is do Sistema
 
@@ -37,6 +27,8 @@ Além disso, no src do front-end temos o ponto inicial da aplicação (index.js)
 Em conjunto, esses elementos buscam representar as telas: T01 - Tela Inicial, T02 - Tela de Cadastro e T03 - Tela de Login. 
 
 No src do back-end, há três pastas principais: models, que representa a Camada de Modelo e as pastas config e routes, que representam a Camada de Controle.
+
+A descrição dos elementos representados no diagrama está na tabela a seguir:
 
 
 | Elemento | Descrição  |
