@@ -30,34 +30,32 @@ Esse diagrama apresenta as pastas e componentes mais importantes do sistema, poi
 | Pasta back-end/src/config | Pasta que guarda algumas configurações do back-end, como o banco de dados e a porta.  Também faz parte da camada de Controle |
 | Componentes index | Responsáveis por direcionar a navegação nas pastas|
 
-# Diagramas de Comunicação To-Be
+# Diagramas de Comunicação
 
-Os diagramas abaixo foram desenvolvidos utilizando casos de uso considerados como prioridade, de acordo com o documento do Product Owner.
+Os diagramas a seguir mostram diversos casos de uso envolvendo o foco da nossa aplicação, as notas. Todos os diagramas começam com o usuário logado e na página principal (Dashboard.jsx) e terminam com o resultado do caso de uso sendo salvo no banco de dados.
 
-# Diagrama de Comunicação To-Be - Caso: Upload de Arquivos
-![Diagrama de Comunicação do Upload de Arquivos](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/blob/main/docs/ToBe%20ArquivosUpload.png)
+O intuito desses diagramas é tentar reduzir o uso exagerado do padrão [Facade](https://refactoring.guru/pt-br/design-patterns/facade), removendo alguns componentes index.js, tornando os diagramas (e a arquitetura) mais fáceis de serem entendidos. Note que os componentes da pasta models e os componentes services.js ainda atuam como na arquitetura [As-Is](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/wiki/Arquitetura-As-Is), representando os padrões [DAO](https://www.devmedia.com.br/dao-pattern-persistencia-de-dados-utilizando-o-padrao-dao/30999) e [Mediator](https://refactoring.guru/pt-br/design-patterns/mediator) respectivamente.
 
-Para acessar a imagem com mais detalhes, use o [Link](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/blob/main/docs/ToBe%20ArquivosUpload.png?raw=true)
+## Criar Nova Nota
 
-Nesse diagrama está representado o fluxo onde um usuário já logado upa uma imagem. Após ser direcionado da Tela Principal para a Tela de Conteúdo de uma Pasta, a interface de Arquivos do Sistemas é exibida, onde o cliente poderá selecionar um arquivo para ser upado. O arquivo selecionado é enviado para uma atualização no Banco de Dados e em seguida o cliente recebe uma confirmação.
+![To-Be New Note](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/blob/main/docs/To-Be%20New%20Note.png?raw=true)
 
-# Diagrama de Comunicação To-Be - Caso: Usuário acessar o conteúdo de uma pasta
+Para acessar a imagem com mais detalhes, use o [Link](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/blob/main/docs/To-Be%20New%20Note.png?raw=true)
 
+## Editar uma Nota
 
-![ToBe-Pasta](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/blob/main/docs/ToBe-Pasta.png?raw=true)
+![To-Be Edit Note](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/blob/main/docs/To-Be%20Edit%20Note.png?raw=true)
 
-Para acessar a imagem com mais detalhes, use o [Link](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/blob/main/docs/ToBe-Pasta.png?raw=true)
+Para acessar a imagem com mais detalhes, use o [Link](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/blob/main/docs/To-Be%20Edit%20Note.png?raw=true)
 
-Esse diagrama de comunicação apresenta o fluxo do cliente considerando como pré-requisito que ele está logado com sucesso no sistema. A partir da Tela Principal ele está apto a acessar o conteúdo de uma pasta.
+## Excluir Nota
 
-# Diagrama de Comunicação To-Be - Caso: Usuário editar um formulário 
+![To-Be Delete Note](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/blob/main/docs/To-Be%20Delete%20Note.png?raw=true)
 
-![ToBe - Formulário](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/blob/main/docs/ToBe-Formulario.png?raw=true)
+Para acessar a imagem com mais detalhes, use o [Link](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/blob/main/docs/To-Be%20Delete%20Note.png?raw=true)
 
-Para acessar a imagem com mais detalhes, use o [Link](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/blob/main/docs/ToBe-Formulario.png?raw=true)
+## Visualizar Nota
 
-Esse diagrama de comunicação apresenta o fluxo do cliente considerando como pré-requisito que ele está logado com sucesso no sistema. O cliente tem duas opções: acessar a Tela de Leitura de Notas ou acessar a Tela de Templates de Formulários. A partir desse ponto, o cliente pode seguir para a edição de um formulário, que será enviado para o Banco de Dados e atualizado.
+![To-Be View Note](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/blob/main/docs/To-Be%20View%20Note.png?raw=true)
 
-
-
-
+Para acessar a imagem com mais detalhes, use o [Link](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/blob/main/docs/To-Be%20View%20Note.png?raw=true)
