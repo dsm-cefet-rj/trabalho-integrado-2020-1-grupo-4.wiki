@@ -36,8 +36,8 @@ A descrição dos elementos representados no diagrama está na tabela a seguir:
 | App.js | Componente que inicia a aplicação, chamando o routes no back-end. |
 | routes.js | Redireciona o usuário para a página inicial da aplicação (Home), ou para a página principal (Dashboard), dependendo se o usuário já está autenticado ou não. | 
 | Componentes index.js | Responsáveis por direcionar a navegação nas pastas. |
-| front-end/src/containers/NotFound | Pasta que armazena o componente NotFound, que é exibe o caso em que a página não foi encontrada.|
-| front-end/src/containers/Dashboard | Pasta que armazena o componente Dashboard, que é exibe a tela principal.|
+| front-end/src/containers/NotFound | Pasta que armazena o componente NotFound, que é exibido caso a página não tenha sido encontrada.|
+| front-end/src/containers/Dashboard | Pasta que armazena o componente Dashboard, que exibe a tela principal.|
 | front-end/src/containers/Home | Pasta onde estão as funcionalidades “Login”, “Reset Password”, “Signup” e “Welcome”  do projeto. |
 | Home.jsx | Componente que representa a página inicial e direciona o usuário para as páginas seguintes. |
 | front-end/src/containers/Home/Pages/Welcome | Pasta que armazena o componente Welcome, que complementa o Home, apresentando o nome do sistema e sua descrição. |
