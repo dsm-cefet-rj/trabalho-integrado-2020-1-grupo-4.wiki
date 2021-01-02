@@ -33,19 +33,22 @@ A descrição dos elementos representados no diagrama está na tabela a seguir:
 
 | Elemento | Descrição  |
 |----------|-------|
-| Componente App | Componente que inicia a aplicação, chamando o routes no back-end. |
-| Componente routes | Redireciona o usuário para a página inicial da aplicação (Home), ou para a página principal (Dashboard), dependendo se o usuário já está autenticado ou não. | 
-| Pasta front-end/src/containers/Home | Pasta onde estão as funcionalidades “Login”, “Reset Password”, “Signup” e “Welcome”  do projeto. |
-| Componente Home | Componente que representa a página inicial e direciona o usuário para as páginas seguintes. |
-| Pasta front-end/src/containers/Home/Pages/Welcome | Pasta que armazena o componente Welcome, que complementa o Home, apresentando o nome do sistema e sua descrição. |
-| Pasta front-end/src/containers/Home/Pages/Login | Pasta que armazena a página de login, onde o usuário entra com seu email e senha para ter acesso ao sistema. |
-| Pasta front-end/src/containers/Home/Pages/Singup | Pasta que armazena a página de Sign Up,  onde o usuário cria uma conta para ter acesso ao sistema. |
-| Pasta front-end/src/containers/Home/Pages/ResetPassword | Pasta que armazena a página de resetar a senha, onde a senha do usuário pode ser alterada. |
-| Pasta front-end/src/components | Pasta onde os componentes usados pelas páginas se encontram, como botões e rotas. São eles: “AppliedRoute”, “AuthenticatedRoute”, “GoBackButton”, “LoaderButton”, “LogOutButton” e “UnauthenticatedRoute”. |
-| Pasta back-end/src/models | Pasta que armazena os modelos do sistema, que representam como os objetos são guardados no banco de dados. |
-| Pasta back-end/src/routes | Pasta que armazena os componentes responsáveis por receber os parâmetros vindos da Camada de Vista, validá-los e criar os modelos usando esses parâmetros. |
-| Pasta back-end/src/config | Pasta que guarda algumas configurações do back-end, como o banco de dados e a porta.  Também faz parte da Camada de Controle.|
-| Componentes index | Responsáveis por direcionar a navegação nas pastas. |
+| App.js | Componente que inicia a aplicação, chamando o routes no back-end. |
+| routes.js | Redireciona o usuário para a página inicial da aplicação (Home), ou para a página principal (Dashboard), dependendo se o usuário já está autenticado ou não. | 
+| Componentes index.js | Responsáveis por direcionar a navegação nas pastas. |
+| front-end/src/containers/NotFound | Pasta que armazena o componente NotFound, que é exibe o caso em que a página não foi encontrada.|
+| front-end/src/containers/Dashboard | Pasta que armazena o componente Dashboard, que é exibe a tela principal.|
+| front-end/src/containers/Home | Pasta onde estão as funcionalidades “Login”, “Reset Password”, “Signup” e “Welcome”  do projeto. |
+| Home.jsx | Componente que representa a página inicial e direciona o usuário para as páginas seguintes. |
+| front-end/src/containers/Home/Pages/Welcome | Pasta que armazena o componente Welcome, que complementa o Home, apresentando o nome do sistema e sua descrição. |
+| front-end/src/containers/Home/Pages/Login | Pasta que armazena a página de login, onde o usuário entra com seu e-mail e senha para ter acesso ao sistema. |
+| front-end/src/containers/Home/Pages/Signup | Pasta que armazena a página de Sign Up,  onde o usuário cria uma conta para ter acesso ao sistema. |
+| front-end/src/containers/Home/Pages/ResetPassword | Pasta que armazena a página de resetar a senha, onde a senha do usuário pode ser alterada. |
+| front-end/src/components | Pasta onde os componentes usados pelas páginas se encontram, como botões e rotas. São eles: “AppliedRoute”, “AuthenticatedRoute”, “GoBackButton”, “LoaderButton”, “LogOutButton” e “UnauthenticatedRoute”. |
+| back-end/src/models | Pasta que armazena os modelos do sistema, que representam como os objetos são guardados no banco de dados. |
+| back-end/src/routes | Pasta que armazena os componentes responsáveis por receber os parâmetros vindos da Camada de Vista, validá-los e criar os modelos usando esses parâmetros. |
+| back-end/src/config | Pasta que guarda algumas configurações do back-end, como o banco de dados e a porta.  Também faz parte da Camada de Controle.|
+
 
 
 # Diagramas de Comunicação
