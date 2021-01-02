@@ -46,15 +46,22 @@ Nesse projeto, a Camada de Vista possui duas pastas principais: containers e com
 | Componentes index | Responsáveis por direcionar a navegação nas pastas. |
 
 
-# Diagrama de Comunicação - Casos: Login e Cadastro
+# Diagramas de Comunicação
 
-![Diagrama de Comunicação Login e Cadastro](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/blob/main/docs/AsIsLoginFinal.png?raw=true)
+Os diagramas a seguir ilustram os caminhos que o sistema faz quando executa 2 operações importantes, o Login e o Sign Up. Ambas as operações começam quando o usuário inicia a aplicação, mas se diferenciam quando se atinge a tela inicial (Welcome.jsx). Outro detalhe importante que esses diagramas mostram é o grande uso de componentes index.js, que atuam como fachadas para as pastas, indicando o uso do padrão de projeto [Facade](https://refactoring.guru/pt-br/design-patterns/facade).
+
+## Login
+
+![Diagrama de Comunicação Login](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/blob/main/docs/AsIsLoginFinal.png?raw=true)
 
 Para acessar a imagem com mais detalhes, use o esse [Link](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/blob/main/docs/AsIsLoginFinal.png?raw=true)
 
+Neste diagrama vemos que o componente services.js atua como uma conexão entre os componentes do front-end e do back-end, indicando que o padrão de projeto [Mediator](https://refactoring.guru/pt-br/design-patterns/mediator) está sendo usado nessa parte do sistema.
 
-![Diagrama de Comunicação Login e Cadastro](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/blob/main/docs/AsIsSignUp.png?raw=true)
+## Sign Up
+
+![Diagrama de Comunicação Sign Up](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/blob/main/docs/AsIsSignUp.png?raw=true)
 
 Para acessar a imagem com mais detalhes, use o esse [Link](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/blob/main/docs/AsIsSignUp.png?raw=true)
 
-Esses diagramas de comunicação apresentam o fluxo do cliente no começo da interação com a aplicação, onde é exigido que ele efetue um login com uma conta já existente ou cadastre uma nova. Quando ele cadastra uma nova conta, ela é enviada para o Banco de Dados. Quando ele efetua o login, as informações inseridas são validadas com as contidas no banco de dados e em seguida ele é direcionado para Tela Inicial, caso o login esteja correto.
+Neste Diagrama vemos que o componente user.js é o único componente responsável por interagir com o banco de dados, indicando o uso do padrão de projeto [DAO (Data Access Object)](https://www.devmedia.com.br/dao-pattern-persistencia-de-dados-utilizando-o-padrao-dao/30999) nos componentes da pasta models.
