@@ -6,7 +6,7 @@ Através do diagrama de componentes, foi possível constatar que o estilo arquit
 
 ![Diagrama de Componentes As-Is do Sistema](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/blob/main/docs/Diagramas%20de%20Componentes%20AsIs.png)
 
-Para acessar a imagem com mais detalhes, use o esse [Link](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/blob/main/docs/Diagramas%20de%20Componentes%20AsIs.png?raw=true)
+Para acessar a imagem com mais detalhes, use o [Link](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/blob/main/docs/Diagramas%20de%20Componentes%20AsIs.png?raw=true)
 
 Esse diagrama apresenta uma visão detalhada das pastas e componentes mais importantes do sistema que haviam sido implementados até o momento. Como dito anteriormente, identificamos que esse projeto utiliza o padrão MVC. O padrão MVC separa a aplicação em 3 camadas: camada de interação do usuário (View), a camada de manipulação dos dados (Model) e camada de controle (Controller).
 
