@@ -61,11 +61,15 @@ O intuito desses diagramas é tentar reduzir o uso exagerado do padrão [Facade]
 
 Para acessar a imagem com mais detalhes, use o [Link](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/blob/main/docs/To-Be%20New%20Note.png?raw=true)
 
+Considerando um cliente já logado no sistema, ao visualizar a Tela Principal (Dashboard) ele pode escolher a opção para criar uma nova nota (NewNote). Internamente será percorrido “notes/service.js”, “routes/noteRoutes.js”, “models/note.js” e, por fim, será armazenada no banco de dados.
+
 ## Editar uma Nota
 
 ![To-Be Edit Note](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/blob/main/docs/To-Be%20Edit%20Note.png?raw=true)
 
 Para acessar a imagem com mais detalhes, use o [Link](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/blob/main/docs/To-Be%20Edit%20Note.png?raw=true)
+
+Considerando um cliente já logado no sistema, ao visualizar a Tela Principal (Dashboard) ele pode escolher uma nota existente para ser editada (EditNote). Internamente será percorrido “notes/service.js”, “routes/noteRoutes.js”, “models/note.js” e, por fim, será atualizada caso alguma mudança tenha sido feita no banco de dados.
 
 ## Excluir Nota
 
@@ -73,8 +77,12 @@ Para acessar a imagem com mais detalhes, use o [Link](https://github.com/dsm-cef
 
 Para acessar a imagem com mais detalhes, use o [Link](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/blob/main/docs/To-Be%20Delete%20Note.png?raw=true)
 
+Considerando um cliente já logado no sistema, ao visualizar a Tela Principal (Dashboard) ele pode escolher uma nota existente para ser excluída (DeleteNote). Internamente será percorrido “notes/service.js”, “routes/noteRoutes.js”, “models/note.js” e, por fim, a nota será removida do banco de dados.
+
 ## Visualizar Nota
 
 ![To-Be View Note](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/blob/main/docs/To-Be%20View%20Note.png?raw=true)
 
 Para acessar a imagem com mais detalhes, use o [Link](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/blob/main/docs/To-Be%20View%20Note.png?raw=true)
+
+Considerando um cliente já logado no sistema, ao visualizar a Tela Principal (Dashboard) ele pode escolher uma nota existente para ler (ViewNote). Internamente será percorrido “notes/service.js”, “routes/noteRoutes.js”, “models/note.js” e, por fim, a nota solicitada será buscada no banco de dados.
