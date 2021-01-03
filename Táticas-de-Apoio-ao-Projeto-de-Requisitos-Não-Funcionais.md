@@ -29,7 +29,7 @@
 * Limitar acessos que um mesmo usuário pode fazer ao sistema e suas respectivas funcionalidades, evitando sobrecargas. (Reduce Contention via Replication)
 
 ### Limitação de upload de arquivos simultâneos
-Evitar sobrecarga do back-end e inconsistência dos dados. (Minimize Use of Shared Resources)
+* Evitar sobrecarga do back-end e inconsistência dos dados. (Minimize Use of Shared Resources)
 
 ### Limitação tamanho dos arquivos de upload
 * Recomendação da equipe de Arquitetura devido a limitações de recursos e tempo para o projeto.
