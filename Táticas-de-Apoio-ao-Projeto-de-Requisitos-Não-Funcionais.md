@@ -18,7 +18,7 @@ Baseado no feedbacks dos testes de segurança, sugerimos que a aplicação utili
 
 * ### Medir a força da senha a ser cadastrada (Defend in depth):
 Além da tática sugerida de utilizar serviços de terceiro confiáveis para acessar o sistema, sugerimos que alguma biblioteca conhecida seja implementada visando medir a força da senha cadastrada. Por segurança, o sistema só deveria aceitar senhas contendo pelo menos uma quantidade mínima de caracteres, letra maiúscula, um número e/ou um caractere especial, por exemplo.
-Exemplo de biblioteca: https://github.com/dropbox/zxcvbn
+Exemplo de biblioteca: [zxcvbn](https://github.com/dropbox/zxcvbn)
 
 * ### Permitir modificar senha:
 Sugerimos que o sistema permita que o usuário modifique a senha. Essa é uma funcionalidade necessária quando temos um sistema que o usuário precisa estar autenticado para acessar o conteúdo. Caso o usuário tenha algum problema com a senha previamente cadastrada, ele deveria ter a possibilidade de alterá-la.
