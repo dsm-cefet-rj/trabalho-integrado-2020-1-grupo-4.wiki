@@ -25,9 +25,23 @@ A pasta components não tem alterações, sendo composta pelas subpastas:
 
 No src do back-end, há três pastas principais: models, que representa a Camada de Modelo e as pastas config e routes, que representam a Camada de Controle.
 
-Na arquitetura As Is é possível constatar que cada pasta contém um arquivo index.js exportando os componentes jsx. Isso poderia configurar o padrão de projetos Façade. Por definição, a intenção desse padrão é “Fornecer uma interface unificada para um conjunto de interfaces em um subsistema. Façade define uma interface de nível mais alto que torna o subsistema mais fácil de ser usado.” Criar Façade onde não é necessário pode ser um problema, dificultando a manutenção visto que os arquivos index.js precisam ser atualizados cada vez que um novo componente jsx é criado. Por esse motivo, como sugestão de melhoria da arquitetura, removemos os arquivos index.js de containers, models, routes e config, deixando apenas os index.js do “front-end/src” e “back-end/src”
+Na arquitetura As Is foi possível constatar que as pastas:
 
-A descrição dos elementos do diagrama está na tabela a seguir:
+* front-end/src/containers/Dashboard
+* front-end/src/containers/Home
+* front-end/src/containers/Home/Pages
+* front-end/src/containers/NotFound
+* back-end/src/routes
+* back-end/src/models
+* back-end/src/config
+
+contém, cada uma, um arquivo index.js exportando os componentes jsx correspondentes.
+
+Isso poderia configurar o padrão de projetos Façade. Por definição, a intenção do padrão Façade é: "Fornecer uma interface unificada para um conjunto de interfaces em um subsistema. Façade define uma interface de nível mais alto que torna o subsistema mais fácil de ser usado."
+
+Criar Façade onde não é necessário pode ser um problema, pois dificulta a manutenção uma vez que os arquivos index.js precisam ser atualizados cada vez que um novo componente é criado. Por esse motivo, visando melhorar a arquitetura, sugerimos na arquitetura To Be remover os arquivos index.js das páginas citadas (e futuras páginas implementadas), deixando apenas os index.js essenciais de "front-end/src" e "back-end/src".
+
+A descrição dos elementos do Diagrama de Componentes To Be está na tabela a seguir:
 
 
 | Elemento | Descrição  |
