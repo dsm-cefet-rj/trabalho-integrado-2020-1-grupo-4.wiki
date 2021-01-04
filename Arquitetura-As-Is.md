@@ -56,16 +56,18 @@ Os diagramas a seguir ilustram os caminhos que o sistema faz quando executa 2 op
 
 ## Login
 
+Neste diagrama vemos que o componente services.js atua como uma conexão entre os componentes do front-end e do back-end, indicando que o padrão de projeto [Mediator](https://refactoring.guru/pt-br/design-patterns/mediator) está sendo usado nessa parte do sistema. 
+
 ![Diagrama de Comunicação Login](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/blob/main/docs/AsIsLoginFinal.png?raw=true)
 
 Para acessar a imagem com mais detalhes, use o esse [Link](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/blob/main/docs/AsIsLoginFinal.png?raw=true)
 
-Neste diagrama vemos que o componente services.js atua como uma conexão entre os componentes do front-end e do back-end, indicando que o padrão de projeto [Mediator](https://refactoring.guru/pt-br/design-patterns/mediator) está sendo usado nessa parte do sistema.
 
 ## Sign Up
+
+Neste Diagrama vemos que o componente user.js é o único componente responsável por interagir com o banco de dados, indicando o uso do padrão de projeto [DAO (Data Access Object)](https://www.devmedia.com.br/dao-pattern-persistencia-de-dados-utilizando-o-padrao-dao/30999) nos componentes da pasta models.
 
 ![Diagrama de Comunicação Sign Up](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/blob/main/docs/AsIsSignUp.png?raw=true)
 
 Para acessar a imagem com mais detalhes, use o esse [Link](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-4/blob/main/docs/AsIsSignUp.png?raw=true)
 
-Neste Diagrama vemos que o componente user.js é o único componente responsável por interagir com o banco de dados, indicando o uso do padrão de projeto [DAO (Data Access Object)](https://www.devmedia.com.br/dao-pattern-persistencia-de-dados-utilizando-o-padrao-dao/30999) nos componentes da pasta models.
