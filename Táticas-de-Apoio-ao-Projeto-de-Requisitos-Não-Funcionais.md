@@ -3,8 +3,8 @@
 
 ## Propostas para a Perspectiva de Segurança:
 
-### Ataques por força bruta (Authenticate the Principals):
-* Princípios da autenticação, utilizando IDs únicos para sessão, usuários e dispositivo/IP. Um mesmo ID não poderia estar em mais de uma sessão ao mesmo tempo.
+* ### Ataques por força bruta (Authenticate the Principals):
+Princípios da autenticação, utilizando IDs únicos para sessão, usuários e dispositivo/IP. Um mesmo ID não poderia estar em mais de uma sessão ao mesmo tempo.
 Exemplo: aplicações que não permitem utilizar várias abas ou vários devices ao mesmo tempo. Como o livro sugeriu, aplicando políticas simples de segurança podemos gerenciar melhor os riscos.
 
 ### Navegação forçada para rotas autenticadas sem login (Authorize Access):
@@ -56,5 +56,5 @@ Exemplo de biblioteca: https://github.com/dropbox/zxcvbn
 * É importante manter um log das transações, caso ocorra algum problema no banco de dados e informação sem backup seja perdida, ou a necessidade de saber se o usuário é responsável por alguma transação. Sugerimos um log, armazenado fora do bando de dados, que registra o tipo de transação e o responsável pela mesma. Assim, problemas no banco de dados não afetam esse log e transações podem ser rastreadas.
 
 ### Implementar Backup no banco de dados (Identify Backup and Disaster Recovery Solutions):
-Caso haja algum problema com o banco de dados, é importante haver um backup disponível. Backups são demorados e costumam afetar a performance do sistema enquanto são feitos. Recomendamos pelo menos um backup por semana, mas o ideal seria um backup por dia. Independente da frequência, recomendados que o backup seja feito num horário de pouco uso do sistema, para que a perda de performance não afete tanto o sistema.
+* Caso haja algum problema com o banco de dados, é importante haver um backup disponível. Backups são demorados e costumam afetar a performance do sistema enquanto são feitos. Recomendamos pelo menos um backup por semana, mas o ideal seria um backup por dia. Independente da frequência, recomendados que o backup seja feito num horário de pouco uso do sistema, para que a perda de performance não afete tanto o sistema.
 
