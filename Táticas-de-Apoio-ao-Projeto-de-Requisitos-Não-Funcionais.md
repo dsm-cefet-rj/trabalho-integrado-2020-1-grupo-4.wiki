@@ -1,5 +1,5 @@
 # Táticas de Apoio ao Projeto de Requisitos Não Funcionais
-> Táticas baseadas no livro "Software Systems Architecture Working with Stakeholders Using Viewpoints and Perspectives", dos autores Nick Rozanski e Eoin Woods. Foram estudados os capítulos: 24 - The Security Perspective, 25 - The Performance and Scalability Perspective, 26 - The Availability and Resilience Perspective e 28 - Others Perspectives. Na documentação abaixo temos a subseção e sua sugestão de melhoria correspondente. Os ajustes sugeridos são baseado nos problemas encontrados nos testes de segurança:
+> Táticas baseadas no livro "Software Systems Architecture Working with Stakeholders Using Viewpoints and Perspectives", dos autores Nick Rozanski e Eoin Woods. Foram estudados os capítulos: 24 - The Security Perspective, 25 - The Performance and Scalability Perspective, 26 - The Availability and Resilience Perspective e 28 - Others Perspectives. Na documentação abaixo temos a subseção e sua sugestão de melhoria correspondente. Os ajustes sugeridos são baseados nos problemas encontrados nos testes de segurança:
 
 ## Propostas para a Perspectiva de Segurança:
 
